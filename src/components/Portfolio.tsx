@@ -3,12 +3,14 @@
 import { motion } from 'framer-motion';
 
 const works = [
-  { id: 1, title: 'Mainstage Riot', category: 'Live', img: '/images/p1.png', size: 'large' },
-  { id: 2, title: 'The Void', category: 'BTS', img: '/images/bts.png', size: 'small' },
-  { id: 3, title: 'Sonic Wave', category: 'Editorial', img: '/images/p2.png', size: 'medium' },
-  { id: 4, title: 'Backstage Quiet', category: 'Editorial', img: '/images/about.png', size: 'medium' },
-  { id: 5, title: 'Mixing Obsidian', category: 'Studio', img: '/images/p3.png', size: 'small' },
-  { id: 6, title: 'Festival Horizon', category: 'Live', img: '/images/hero.png', size: 'large' },
+  { id: 1, title: 'Little Stranger', category: 'Live', img: '/images/Little Stranger 1.jpg', size: 'large' },
+  { id: 2, title: 'Stage Access', category: 'BTS', img: '/images/Stick and Guest Vocalist.jpg', size: 'small' },
+  { id: 3, title: 'The Movement', category: 'Live', img: '/images/Little Stranger & The Movement Jam.jpg', size: 'medium' },
+  { id: 4, title: 'Matt Poynter', category: 'Editorial', img: '/images/Matt Poynter 3.jpg', size: 'medium' },
+  { id: 5, title: 'Mainstage Riot', category: 'Live', img: '/images/p1.png', size: 'small' },
+  { id: 6, title: 'Sonic Wave', category: 'Editorial', img: '/images/p2.png', size: 'medium' },
+  { id: 7, title: 'Mixing Obsidian', category: 'Studio', img: '/images/p3.png', size: 'small' },
+  { id: 8, title: 'Festival Horizon', category: 'Live', img: '/images/hero.png', size: 'large' },
 ];
 
 export default function Portfolio() {

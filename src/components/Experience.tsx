@@ -44,7 +44,7 @@ export default function Experience() {
             </div>
           </motion.div>
 
-          <motion.div
+        <motion.div
             initial={{ opacity: 0, scale: 0.9 }}
             whileInView={{ opacity: 1, scale: 1 }}
             transition={{ duration: 1.2 }}
@@ -52,7 +52,7 @@ export default function Experience() {
             className="relative aspect-[4/5] overflow-hidden rounded-sm"
           >
             <img 
-              src="/images/about.png" 
+              src="/images/Stick and Guest Vocalist.jpg" 
               alt="Elite Production Environment" 
               className="w-full h-full object-cover grayscale brightness-75 transition-all duration-700 hover:grayscale-0"
             />
