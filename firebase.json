@@ -1,5 +1,6 @@
 {
   "hosting": {
+    "site": "blue-beat-web-888",
     "public": "out",
     "ignore": [
       "firebase.json",

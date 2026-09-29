@@ -1,15 +1,22 @@
 'use client';
 
 import { useEffect, useState } from 'react';
-import { motion } from 'framer-motion';
+import { motion, useSpring, useMotionValue } from 'framer-motion';
 
 export default function CustomCursor() {
-  const [position, setPosition] = useState({ x: 0, y: 0 });
+  const mouseX = useMotionValue(0);
+  const mouseY = useMotionValue(0);
+  
+  const springConfig = { damping: 25, stiffness: 200 };
+  const followerX = useSpring(mouseX, springConfig);
+  const followerY = useSpring(mouseY, springConfig);
+
   const [isPointer, setIsPointer] = useState(false);
 
   useEffect(() => {
     const handleMouseMove = (e: MouseEvent) => {
-      setPosition({ x: e.clientX, y: e.clientY });
+      mouseX.set(e.clientX);
+      mouseY.set(e.clientY);
       
       const target = e.target as HTMLElement;
       if (target) {
@@ -22,27 +29,32 @@ export default function CustomCursor() {
   }, []);
 
   return (
-    <motion.div
-      id="custom-cursor"
-      animate={{
-        x: position.x,
-        y: position.y,
-        scale: isPointer ? 2.5 : 1,
-        opacity: isPointer ? 0.3 : 1,
-      }}
-      transition={{
-        x: { type: 'spring', damping: 30, stiffness: 400, restDelta: 0.001 },
-        y: { type: 'spring', damping: 30, stiffness: 400, restDelta: 0.001 },
-        scale: { duration: 0.2 },
-        opacity: { duration: 0.2 },
-      }}
-      style={{
-        translateX: '-50%',
-        translateY: '-50%',
-        position: 'fixed',
-        top: 0,
-        left: 0,
-      }}
-    />
+    <>
+      <motion.div
+        id="custom-cursor"
+        style={{
+          x: mouseX,
+          y: mouseY,
+          translateX: '-50%',
+          translateY: '-50%',
+        }}
+        animate={{
+          scale: isPointer ? 0.5 : 1,
+        }}
+      />
+      <motion.div
+        id="custom-cursor-follower"
+        style={{
+          x: followerX,
+          y: followerY,
+          translateX: '-50%',
+          translateY: '-50%',
+        }}
+        animate={{
+          scale: isPointer ? 1.5 : 1,
+        }}
+      />
+    </>
   );
 }
+
