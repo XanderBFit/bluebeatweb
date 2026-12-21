@@ -2,10 +2,10 @@
 
 import { motion } from 'framer-motion';
 import { useRef, useState } from 'react';
-import { Music, Plane, Camera, Sliders, Cpu, ArrowUpRight } from 'lucide-react';
+import { Music, Plane, Camera, Sliders, Cpu, ArrowUpRight, type LucideIcon } from 'lucide-react';
 
 interface Capability {
-  icon: any;
+  icon: LucideIcon;
   tag: string;
   title: string;
   description: string;
@@ -72,7 +72,7 @@ function CapabilityCard({ item, index }: { item: Capability; index: number }) {
 
   return (
     <motion.div
-      initial={{ opacity: 0, y: 40 }}
+      initial={false}
       whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: true }}
       transition={{ duration: 0.8, delay: index * 0.1, ease: [0.16, 1, 0.3, 1] }}
@@ -118,7 +118,7 @@ function CapabilityCard({ item, index }: { item: Capability; index: number }) {
                   key={i}
                   className="text-[10px] font-mono text-white/50 bg-white/5 px-2.5 py-1 rounded-md"
                 >
-                  ✓ {spec}
+                  {spec}
                 </span>
               ))}
             </div>
@@ -147,7 +147,7 @@ export default function Experience() {
         <div className="mb-20 flex flex-col md:flex-row justify-between items-start md:items-end gap-8">
           <div>
             <motion.div
-              initial={{ opacity: 0, y: 15 }}
+              initial={false}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               className="flex items-center gap-3 mb-4"
@@ -158,7 +158,7 @@ export default function Experience() {
               </span>
             </motion.div>
             <motion.h2
-              initial={{ opacity: 0, y: 25 }}
+              initial={false}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ duration: 1, ease: [0.16, 1, 0.3, 1] }}
@@ -169,7 +169,7 @@ export default function Experience() {
           </div>
 
           <motion.p
-            initial={{ opacity: 0 }}
+            initial={false}
             whileInView={{ opacity: 1 }}
             viewport={{ once: true }}
             transition={{ delay: 0.2, duration: 1 }}

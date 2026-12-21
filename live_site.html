@@ -1,0 +1,1800 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Blue Beat Productions in Knoxville, TN offers state-of-the-art music production, custom composition, mixing & mastering, cinematic drone videography, and sync licensing consultation. Founded by Alexander Blue.">
+  <meta name="keywords" content="Knoxville music producer, music composer Knoxville TN, sync-ready music, audio engineer Knoxville, Blue Beat Productions, full-service production studio, best DJ Knoxville, best podcast Knoxville, Knoxville's Finest award, DJ Blue, Simmer Down Central, award-winning, Scruffy City Skies, drone videography Knoxville, free online mastering, web-based audio mastering, Knoxville mastering engineer">
+  <meta name="author" content="Blue Beat Productions">
+  <link rel="canonical" href="https://bluebeatproductions.com/">
+  <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+  <link rel="alternate icon" type="image/png" href="/assets/favicon.png">
+  
+  <!-- Open Graph / Social Previews -->
+  <meta property="og:title" content="Blue Beat Productions | State-of-the-Art Music & Media Production">
+  <meta property="og:description" content="Elite sound design, custom score, and drone visuals in Knoxville, TN. Discover the boutique studio founded by Alexander Blue.">
+  <meta property="og:image" content="/assets/hero_bg.png">
+  <meta property="og:url" content="https://bluebeatproductions.com">
+  <meta property="og:type" content="website">
+
+  <title>Blue Beat Productions | Premium Music & Media Studio, Knoxville TN</title>
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  
+  <!-- Main Stylesheets -->
+  <link rel="stylesheet" href="/style.css">
+  <link rel="stylesheet" href="/bluebeat-studio.css">
+
+  <!-- client-side MP3 Encoder Library -->
+  <script src="/vendor/lame.min.js"></script>
+
+  <!-- Structured Data (JSON-LD) for SEO -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "MusicRecordingStudio",
+    "name": "Blue Beat Productions",
+    "image": "https://bluebeatproductions.com/assets/blue-beat-logo-3.png",
+    "@id": "https://bluebeatproductions.com",
+    "url": "https://bluebeatproductions.com",
+    "telephone": "8659992449",
+    "priceRange": "$$",
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": 35.9401,
+      "longitude": -84.0048
+    },
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "301 Cheshire Drive",
+      "addressLocality": "Knoxville",
+      "addressRegion": "TN",
+      "postalCode": "37919",
+      "addressCountry": "US"
+    },
+    "openingHoursSpecification": {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday",
+        "Saturday",
+        "Sunday"
+      ],
+      "opens": "09:00",
+      "closes": "21:00"
+    },
+    "sameAs": [
+      "https://instagram.com/bluebeatproductions",
+      "https://youtube.com/@bluebeatproductions",
+      "https://www.mixcloud.com/SIMMERDOWNCENTRAL/"
+    ],
+    "description": "Award-winning Knoxville music production studio specializing in custom composition, mixing, mastering, and cinematic drone visuals.",
+    "review": [
+      {
+        "@type": "Review",
+        "author": {
+          "@type": "Person",
+          "name": "Amelia D."
+        },
+        "reviewRating": {
+          "@type": "Rating",
+          "ratingValue": "5"
+        },
+        "reviewBody": "Blue is one of the best producers I’ve worked with so far musically. He has such an ear for beauty and magick and shares his light so beautifully with others. I love working with him."
+      },
+      {
+        "@type": "Review",
+        "author": {
+          "@type": "Person",
+          "name": "Jessie K."
+        },
+        "reviewRating": {
+          "@type": "Rating",
+          "ratingValue": "5"
+        },
+        "reviewBody": "Blue is so skilled with many things from videography, to music production. Highly recommend. One stop shop for editing my original song while helping me shoot the video too!"
+      }
+    ]
+  }
+  </script>
+  <script type="module" crossorigin src="/assets/modulepreload-polyfill-B5Qt9EMX.js"></script>
+  <script type="module" crossorigin src="/assets/main-Dn6BrVQS.js"></script>
+  <link rel="stylesheet" crossorigin href="/assets/style-jswv5CtL.css">
+  <link rel="stylesheet" crossorigin href="/assets/sync-analyzer-DfskSOld.css">
+</head>
+<body>
+
+  <!-- Ambient Deep Backdrop -->
+  <div class="bb-ambient-backdrop"></div>
+
+  <!-- Header & Navigation -->
+  <header id="site-header">
+    <div class="container header-container">
+      <a href="/" class="logo" id="logo-link" style="display: flex; flex-direction: row; align-items: center; gap: 12px; text-decoration: none;">
+        <img src="/assets/logo_live.png" alt="Blue Beat Productions Logo" style="height: 40px; width: auto; object-fit: contain; filter: drop-shadow(0 0 8px rgba(6, 182, 212, 0.4));">
+        <div style="display: flex; flex-direction: column; font-family: 'Outfit', sans-serif; line-height: 1.1; text-align: left;">
+          <span style="font-size: 1.1rem; font-weight: 800; color: #fff; letter-spacing: 0.05em;">BLUE BEAT</span>
+          <span style="font-size: 0.68rem; font-weight: 600; color: var(--text-muted); letter-spacing: 0.15em;">PRODUCTIONS</span>
+        </div>
+      </a>
+      
+      <nav class="nav-menu" id="nav-menu">
+        <ul>
+          <li><a href="/" class="nav-link active">Home</a></li>
+          <li><a href="#showcase-player" class="nav-link">Music</a></li>
+          <li><a href="/visuals.html" class="nav-link">Visuals</a></li>
+          <li><a href="#services" class="nav-link">Services</a></li>
+          <li><a href="#project-estimator" class="nav-link">Rate Estimator</a></li>
+          <li><a href="/about.html" class="nav-link">About</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions" style="display: flex; align-items: center; gap: 14px;">
+        <a href="#contact" class="bb-btn-primary" style="padding: 10px 22px; font-size: 0.85rem;">
+          <span>Let's Work Together</span>
+        </a>
+        <button class="mobile-nav-toggle" id="mobile-toggle" aria-label="Toggle navigation">
+          <svg viewBox="0 0 24 24" width="24" height="24">
+            <line x1="4" y1="6" x2="20" y2="6" stroke="currentColor" stroke-width="2" stroke-linecap="round"></line>
+            <line x1="4" y1="12" x2="20" y2="12" stroke="currentColor" stroke-width="2" stroke-linecap="round" id="middle-line"></line>
+            <line x1="4" y1="18" x2="20" y2="18" stroke="currentColor" stroke-width="2" stroke-linecap="round"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- High-Converting Hero Section with Executive Awards & Sonic Visualizer -->
+    <section id="hero" class="bb-hero-section">
+      <div class="container">
+
+        <!-- 1. Executive Founder & Awards Prestige Strip at Top of Page -->
+        <div class="bb-prestige-bar">
+          <div class="bb-founder-prestige">
+            <div class="bb-founder-avatar-wrap">
+              <img src="/assets/alexander_blue_portrait.jpg" alt="Alexander Blue - Producer, Sound Engineer & Founder" class="bb-founder-avatar" />
+              <div class="bb-founder-status-dot" title="In Studio · Knoxville, TN"></div>
+            </div>
+            <div class="bb-founder-info">
+              <div class="bb-founder-name">Alexander Blue</div>
+              <div class="bb-founder-title">Founder · Producer &amp; Audio Engineer</div>
+            </div>
+          </div>
+
+          <div class="bb-prestige-divider"></div>
+
+          <div class="bb-awards-grid">
+            <div class="bb-award-item bb-award-highlight">
+              <img src="/assets/knoxville_finest_badge.png" alt="Knoxville's Finest Blank Readers Poll Winner" class="bb-award-badge-img" />
+              <div class="bb-award-meta">
+                <strong>KNOXVILLE'S FINEST WINNER</strong>
+                <span>Best DJ &amp; Best Podcast</span>
+              </div>
+            </div>
+
+            <div class="bb-award-item">
+              <div style="display:flex; align-items:center; justify-content:center; width:34px; height:34px; border-radius:8px; background:rgba(245, 158, 11, 0.15); color:#f59e0b; flex-shrink:0;">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="7"></circle><polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"></polyline></svg>
+              </div>
+              <div class="bb-award-meta">
+                <strong>2ND PLACE IN KNOXVILLE</strong>
+                <span>Event Photography &amp; Radio Show</span>
+              </div>
+            </div>
+
+            <div class="bb-award-item">
+              <div style="display:flex; align-items:center; justify-content:center; width:34px; height:34px; border-radius:8px; background:rgba(6, 182, 212, 0.15); color:#06b6d4; flex-shrink:0;">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="2"></circle><path d="M16.24 7.76a6 6 0 0 1 0 8.49m-8.48-.01a6 6 0 0 1 0-8.49m11.31-2.82a10 10 0 0 1 0 14.14m-14.14 0a10 10 0 0 1 0-14.14"></path></svg>
+              </div>
+              <div class="bb-award-meta">
+                <strong>WOZO 103.9 FM HOST</strong>
+                <span>People's Radio · Simmer Down</span>
+              </div>
+            </div>
+
+            <div class="bb-award-item">
+              <div style="display:flex; align-items:center; justify-content:center; width:34px; height:34px; border-radius:8px; background:rgba(16, 185, 129, 0.15); color:#10b981; flex-shrink:0;">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 2 7 12 12 22 7 12 2"></polygon><polyline points="2 17 12 22 22 17"></polyline><polyline points="2 12 12 17 22 12"></polyline></svg>
+              </div>
+              <div class="bb-award-meta">
+                <strong>FAA PART 107 LICENSED</strong>
+                <span>Commercial 4K Drone · $2M Insured</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 2. The Main Hero Grid (Sound That Moves People + Cyber-Cat Visualizer) -->
+        <div class="bb-hero-grid">
+
+          <!-- Left Column: Headline, Brand & Conversion CTAs -->
+          <div class="bb-hero-content">
+            <div class="bb-hero-eyebrow">
+              <span class="bb-eyebrow-dot"></span>
+              <span>KNOXVILLE, TN ✦ FULL-SERVICE MUSIC &amp; MEDIA STUDIO</span>
+            </div>
+
+            <h1 class="bb-hero-headline">
+              Sound that<br>
+              <span class="bb-glow-cyan">moves people.</span>
+            </h1>
+
+            <div class="bb-hero-brand-tag">
+              <span>BLUE BEAT PRODUCTIONS</span>
+            </div>
+
+            <p class="bb-hero-subtext">
+              Where high-end audio craft meets authentic creative collaboration. Radio-ready hybrid mixing &amp; mastering, custom film score, vocal production, and 4K cinematic aerial drone media in Knoxville, TN. We take the time to listen, care about your craft, and bring your vision to life.
+            </p>
+
+            <div class="bb-hero-actions">
+              <a href="#services" class="bb-btn-explore">
+                <span>EXPLORE CREATIVE SUITE</span>
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
+              </a>
+              <a href="#contact" class="bb-btn-consult">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect><line x1="16" y1="2" x2="16" y2="6"></line><line x1="8" y1="2" x2="8" y2="6"></line><line x1="3" y1="10" x2="21" y2="10"></line></svg>
+                <span>Book Free Consult</span>
+              </a>
+            </div>
+
+            <!-- Welcoming Studio Pillars / Reassurance -->
+            <div class="bb-hero-reassurance">
+              <div class="bb-reassurance-item">
+                <span class="bb-reassurance-icon">
+                  <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="#22d3ee" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg>
+                </span>
+                <span><strong>Friendly &amp; Collaborative:</strong> Zero studio intimidation — every artist and idea is respected and nurtured.</span>
+              </div>
+              <div class="bb-reassurance-item">
+                <span class="bb-reassurance-icon">
+                  <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="#22d3ee" stroke-width="2"><path d="M18 8h1a4 4 0 0 1 0 8h-1"></path><path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z"></path><line x1="6" y1="1" x2="6" y2="4"></line><line x1="10" y1="1" x2="10" y2="4"></line><line x1="14" y1="1" x2="14" y2="4"></line></svg>
+                </span>
+                <span><strong>Free Consultation:</strong> Plan your project over coffee or a call before spending a single dollar.</span>
+              </div>
+            </div>
+
+            <!-- Quick Service Selector Funnel -->
+            <div class="bb-funnel-selector">
+              <div class="bb-funnel-label">What can we help you create?</div>
+              <div class="bb-funnel-pills">
+                <a href="https://www.airtightaudio.com/" target="_blank" rel="noopener" class="bb-funnel-pill">
+                  <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><line x1="4" y1="21" x2="4" y2="14"></line><line x1="4" y1="10" x2="4" y2="3"></line><line x1="12" y1="21" x2="12" y2="12"></line><line x1="12" y1="8" x2="12" y2="3"></line><line x1="20" y1="21" x2="20" y2="16"></line><line x1="20" y1="12" x2="20" y2="3"></line><line x1="1" y1="14" x2="7" y2="14"></line><line x1="9" y1="8" x2="15" y2="8"></line><line x1="17" y1="16" x2="23" y2="16"></line></svg>
+                  <span>airtightaudio.com</span>
+                </a>
+                <a href="https://flyscruffycity.com/" target="_blank" rel="noopener" class="bb-funnel-pill">
+                  <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 2 7 12 12 22 7 12 2"></polygon><polyline points="2 17 12 22 22 17"></polyline><polyline points="2 12 12 17 22 12"></polyline></svg>
+                  <span>flyscruffycity.com</span>
+                </a>
+                <a href="https://simmerdowncentral.com/" target="_blank" rel="noopener" class="bb-funnel-pill">
+                  <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="2"></circle><path d="M16.24 7.76a6 6 0 0 1 0 8.49m-8.48-.01a6 6 0 0 1 0-8.49m11.31-2.82a10 10 0 0 1 0 14.14m-14.14 0a10 10 0 0 1 0-14.14"></path></svg>
+                  <span>simmerdowncentral.com</span>
+                </a>
+                <a href="https://bluecatcollective.com/" target="_blank" rel="noopener" class="bb-funnel-pill">
+                  <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
+                  <span>bluecatcollective.com</span>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Column: Glowing Cyber-Cat Visualizer Showcase Hub -->
+          <div class="bb-hero-showcase">
+            <div class="bb-cyber-visualizer-card">
+              
+              <!-- Subtle Background Oscilloscope Wave Wings Behind Hub -->
+              <div class="bb-visualizer-wave-wings" style="background-image: url('/assets/hero_audio_wave.jpg');"></div>
+
+              <!-- Floating Sonic Spec Pills Positioned Cleanly at Top Corners Away from Bottom Box -->
+              <div class="bb-cyber-badge top-left">
+                <span>96kHz / 24-BIT MASTER</span>
+              </div>
+              <div class="bb-cyber-badge top-right">
+                <span class="bb-dot-pulse"></span>
+                <span>BROADCAST READY</span>
+              </div>
+
+              <!-- Concentric Rings & Equalizer System -->
+              <div class="bb-cyber-hub-wrap">
+                <!-- Outer Neon Pulsing Ring -->
+                <div class="bb-ring-outer"></div>
+                <!-- Middle Frequency Ticks Ring -->
+                <div class="bb-ring-ticks"></div>
+                <!-- Inner Neon Cyan Glow Ring -->
+                <div class="bb-ring-inner"></div>
+
+                <!-- Centerpiece: Cyber-Cat Emblem with Play Trigger -->
+                <div class="bb-cyber-center" id="bbHeroCyberPlayBtn" title="Click to Preview Studio Master">
+                  <img src="/assets/hero_cyber_visualizer_cat.jpg" alt="Blue Beat Cyber Visualizer Cat" class="bb-cyber-cat-img" />
+                  <div class="bb-cyber-play-overlay">
+                    <svg viewBox="0 0 24 24" width="34" height="34" fill="currentColor" id="bbHeroCyberPlayIcon"><polygon points="7 5 19 12 7 19 7 5"></polygon></svg>
+                  </div>
+                  <div class="bb-cyber-pulse-aura"></div>
+                </div>
+              </div>
+
+              <!-- 100% Pre-cleared Pill sits centered between wheel and track box -->
+              <div class="bb-cyber-badge preclear-pill">
+                <span>100% PRE-CLEARED ONE-STOP</span>
+              </div>
+
+              <!-- Live Preview Track Footer Bar: Moved Down with Dedicated Breathing Room -->
+              <div class="bb-cyber-track-bar">
+                <div class="bb-cyber-track-info">
+                  <div class="bb-cyber-track-title" id="hero-featured-title">Spill the Tea</div>
+                  <div class="bb-cyber-track-sub" id="hero-featured-genre">Pop / R&amp;B ✦ Amelia Doll &amp; Alexander Blue</div>
+                </div>
+                <div class="bb-cyber-track-time" id="hero-featured-time">0:00 / 3:25</div>
+                <a href="#showcase-player" class="bb-cyber-explore-link">Catalog (14) &rarr;</a>
+              </div>
+
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Authority Credibility Strip -->
+    <section id="awards" class="bb-authority-strip">
+      <div class="container">
+        <div class="bb-authority-grid">
+          <div class="bb-authority-item">
+            <span class="icon">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="5" width="20" height="14" rx="2"></rect><line x1="6" y1="5" x2="6" y2="13"></line><line x1="10" y1="5" x2="10" y2="13"></line><line x1="14" y1="5" x2="14" y2="13"></line><line x1="18" y1="5" x2="18" y2="13"></line></svg>
+            </span>
+            <span>Classically Trained Pianist &amp; Composer</span>
+          </div>
+          <div class="bb-authority-item">
+            <span class="icon">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 2 7 12 12 22 7 12 2"></polygon><polyline points="2 17 12 22 22 17"></polyline><polyline points="2 12 12 17 22 12"></polyline></svg>
+            </span>
+            <span>FAA Part 107 Certified Commercial Drone Pilot</span>
+          </div>
+          <div class="bb-authority-item">
+            <span class="icon">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="7"></circle><polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"></polyline></svg>
+            </span>
+            <span>Knoxville's Finest Winner: Best DJ &amp; Best Podcast</span>
+          </div>
+          <div class="bb-authority-item">
+            <span class="icon">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"></path><circle cx="12" cy="13" r="4"></circle></svg>
+            </span>
+            <span>2nd Place Knoxville: Event Photography &amp; Radio Show</span>
+          </div>
+          <div class="bb-authority-item">
+            <span class="icon">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="2"></circle><path d="M16.24 7.76a6 6 0 0 1 0 8.49m-8.48-.01a6 6 0 0 1 0-8.49m11.31-2.82a10 10 0 0 1 0 14.14m-14.14 0a10 10 0 0 1 0-14.14"></path></svg>
+            </span>
+            <span>WOZO 103.9 FM Radio Host (Formerly WUTK 90.3 FM)</span>
+          </div>
+          <div class="bb-authority-item">
+            <span class="icon">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon><path d="M19.07 4.93a10 10 0 0 1 0 14.14M15.54 8.46a5 5 0 0 1 0 7.07"></path></svg>
+            </span>
+            <span>Broadcast-Ready 24-Bit WAV Master Stems</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+        <!-- Showcase Audio Player with Reactive Spectrum Visualizer -->
+    <section id="showcase-player" class="bb-player-section">
+      <div class="container">
+        
+        <div class="section-header text-center" style="margin-bottom: 40px;">
+          <span class="section-tag" style="background: rgba(6, 182, 212, 0.12); color: var(--bb-cyan-bright); padding: 6px 16px; border-radius: 50px; font-size: 0.78rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.1em; border: 1px solid rgba(6, 182, 212, 0.25);">
+            Studio Showcase
+          </span>
+          <h2 class="section-title" style="font-family: 'Outfit', sans-serif; font-size: clamp(2.2rem, 4vw, 3.2rem); font-weight: 800; color: #fff; margin: 16px 0 12px 0;">
+            Signature Releases &amp; Master Catalog
+          </h2>
+          <p class="section-subtitle" style="color: var(--bb-text-muted); max-width: 640px; margin: 0 auto; font-size: 1.05rem;">
+            Experience our commercial production, bespoke scores, and broadcast masters with our live audio spectrum visualizer. Every track is available for immediate sync licensing and reference.
+          </p>
+        </div>
+
+        <div class="bb-player-container">
+          <!-- Top Deck: Album Art + Visualizer + Main Transport -->
+          <div class="bb-player-main-deck">
+            
+            <!-- Left Deck: Artwork & Metadata -->
+            <div class="bb-deck-art-column">
+              <div class="bb-deck-art-box" id="bb-now-art">
+                <img src="/assets/spill_the_tea_cover.jpg" alt="Now Playing Track Art">
+              </div>
+              <h3 class="bb-now-playing-title" id="bb-now-title" style="font-family: 'Outfit', sans-serif; font-size: 1.3rem; font-weight: 700; color: #fff; margin: 0 0 6px 0;">
+                Spill the Tea
+              </h3>
+              <p class="bb-now-playing-genre" id="bb-now-genre" style="font-size: 0.85rem; color: var(--bb-text-muted); margin: 0;">
+                Pop / R&amp;B ✦ Amelia Doll &amp; Alexander Blue
+              </p>
+            </div>
+
+            <!-- Right Deck: Real-Time Spectrum Visualizer & Controls -->
+            <div class="bb-deck-controls-column">
+              <!-- Visualizer Stage -->
+              <div class="bb-visualizer-stage">
+                <canvas id="bb-visualizer-canvas" class="bb-visualizer-canvas"></canvas>
+              </div>
+
+              <!-- Scrubber -->
+              <div class="bb-progress-bar-wrap">
+                <span class="bb-time-stamp" id="bb-now-curr">0:00</span>
+                <div class="bb-progress-track" id="bb-progress-container">
+                  <div class="bb-progress-fill" id="bb-progress-fill"></div>
+                </div>
+                <span class="bb-time-stamp" id="bb-now-dur">3:25</span>
+              </div>
+
+              <!-- Transport Buttons & Actions -->
+              <div class="bb-deck-controls-row">
+                <div class="bb-transport-btns">
+                  <button class="bb-ctrl-btn" id="bb-prev-btn" aria-label="Previous Track">
+                    <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><polygon points="19 20 9 12 19 4 19 20"></polygon><line x1="5" y1="5" x2="5" y2="19" stroke="currentColor" stroke-width="2.5"></line></svg>
+                  </button>
+                  <button class="bb-ctrl-play-btn" id="bb-play-btn" aria-label="Play or Pause">
+                    <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><polygon points="6 4 20 12 6 20 6 4"></polygon></svg>
+                  </button>
+                  <button class="bb-ctrl-btn" id="bb-next-btn" aria-label="Next Track">
+                    <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><polygon points="5 20 15 12 5 4 5 20"></polygon><line x1="19" y1="5" x2="19" y2="19" stroke="currentColor" stroke-width="2.5"></line></svg>
+                  </button>
+                </div>
+
+                <div class="bb-extra-deck-actions">
+                  <div style="display: flex; align-items: center; gap: 8px;">
+                    <button id="bb-volume-btn" style="background: none; border: none; color: var(--bb-text-muted); cursor: pointer; display: flex; align-items: center;" aria-label="Mute Volume">
+                      <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon><path d="M19.07 4.93a10 10 0 0 1 0 14.14M15.54 8.46a5 5 0 0 1 0 7.07"></path></svg>
+                    </button>
+                    <input type="range" id="bb-volume-slider" class="bb-volume-slider" min="0" max="1" step="0.05" value="0.85" aria-label="Volume">
+                  </div>
+                  <button class="bb-inquire-btn" id="bb-inquire-track-btn">
+                    Inquire / License This Track ↗
+                  </button>
+                </div>
+              </div>
+
+            </div>
+          </div>
+
+          <!-- Genre Filter Pills -->
+          <div class="bb-category-filters">
+            <button class="bb-filter-pill active" data-category="all">All Releases (14)</button>
+            <button class="bb-filter-pill" data-category="pop">Pop &amp; R&amp;B</button>
+            <button class="bb-filter-pill" data-category="cinematic">Cinematic &amp; Score</button>
+            <button class="bb-filter-pill" data-category="funk">Funk &amp; Groove</button>
+            <button class="bb-filter-pill" data-category="electronic">Electronic &amp; Ambient</button>
+            <button class="bb-filter-pill" data-category="reggae">Reggae &amp; Dub</button>
+          </div>
+
+          <!-- Playlist Rows -->
+          <div class="bb-playlist-list" id="bb-playlist">
+            <div class="bb-track-row active" data-id="0" data-category="pop">
+              <div class="bb-row-left">
+                <span class="bb-row-num">01</span>
+                <button type="button" class="bb-row-play-btn" aria-label="Play or Pause Spill the Tea">
+                  <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><polygon points="6 4 20 12 6 20 6 4"></polygon></svg>
+                </button>
+                <div style="width: 38px; height: 38px; border-radius: 8px; overflow: hidden; flex-shrink: 0; background: #0f172a; border: 1px solid rgba(255,255,255,0.08);">
+                  <img src="/assets/spill_the_tea_cover.jpg" alt="Spill the Tea" style="width: 100%; height: 100%; object-fit: cover;">
+                </div>
+                <div class="bb-row-info">
+                  <h4 class="bb-row-title">Spill the Tea</h4>
+                  <div class="bb-row-genre">Amelia Doll & Alexander Blue · <span style="color: var(--bb-cyan-bright); font-weight: 600;">Pop / R&B</span> · 104 BPM · E Minor</div>
+                </div>
+              </div>
+              <div class="bb-row-right">
+                <span class="bb-row-tag">Acapella & Instrumental Available</span>
+                <span class="bb-row-dur">3:25</span>
+                <button type="button" class="bb-row-license-btn" data-track-id="0" data-track-title="Spill the Tea" title="Inquire about sync licensing for Spill the Tea">
+                  Inquire / License ↗
+                </button>
+              </div>
+            </div>
+            <div class="bb-track-row " data-id="1" data-category="funk">
+              <div class="bb-row-left">
+                <span class="bb-row-num">02</span>
+                <button type="button" class="bb-row-play-btn" aria-label="Play or Pause F to the UNK">
+                  <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><polygon points="6 4 20 12 6 20 6 4"></polygon></svg>
+                </button>
+                <div style="width: 38px; height: 38px; border-radius: 8px; overflow: hidden; flex-shrink: 0; background: #0f172a; border: 1px solid rgba(255,255,255,0.08);">
+                  <img src="/assets/blue-beat-logo-3.png" alt="F to the UNK" style="width: 100%; height: 100%; object-fit: cover;">
+                </div>
+                <div class="bb-row-info">
+                  <h4 class="bb-row-title">F to the UNK</h4>
+                  <div class="bb-row-genre">Alexander Blue · <span style="color: var(--bb-cyan-bright); font-weight: 600;">Funk / Groove</span> · 115 BPM · D Minor</div>
+                </div>
+              </div>
+              <div class="bb-row-right">
+                <span class="bb-row-tag">Stems & Stings Available</span>
+                <span class="bb-row-dur">3:45</span>
+                <button type="button" class="bb-row-license-btn" data-track-id="1" data-track-title="F to the UNK" title="Inquire about sync licensing for F to the UNK">
+                  Inquire / License ↗
+                </button>
+              </div>
+            </div>
+            <div class="bb-track-row " data-id="2" data-category="cinematic">
+              <div class="bb-row-left">
+                <span class="bb-row-num">03</span>
+                <button type="button" class="bb-row-play-btn" aria-label="Play or Pause Someday, But Not Today">
+                  <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><polygon points="6 4 20 12 6 20 6 4"></polygon></svg>
+                </button>
+                <div style="width: 38px; height: 38px; border-radius: 8px; overflow: hidden; flex-shrink: 0; background: #0f172a; border: 1px solid rgba(255,255,255,0.08);">
+                  <img src="/assets/grand_piano_scoring.jpg" alt="Someday, But Not Today" style="width: 100%; height: 100%; object-fit: cover;">
+                </div>
+                <div class="bb-row-info">
+                  <h4 class="bb-row-title">Someday, But Not Today</h4>
+                  <div class="bb-row-genre">Alexander Blue · <span style="color: var(--bb-cyan-bright); font-weight: 600;">Neoclassical Piano / Ambient</span> · 72 BPM · A Minor</div>
+                </div>
+              </div>
+              <div class="bb-row-right">
+                <span class="bb-row-tag">Full Stems Available</span>
+                <span class="bb-row-dur">5:08</span>
+                <button type="button" class="bb-row-license-btn" data-track-id="2" data-track-title="Someday, But Not Today" title="Inquire about sync licensing for Someday, But Not Today">
+                  Inquire / License ↗
+                </button>
+              </div>
+            </div>
+            <div class="bb-track-row " data-id="3" data-category="electronic">
+              <div class="bb-row-left">
+                <span class="bb-row-num">04</span>
+                <button type="button" class="bb-row-play-btn" aria-label="Play or Pause Euphoric Distraction">
+                  <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><polygon points="6 4 20 12 6 20 6 4"></polygon></svg>
+                </button>
+                <div style="width: 38px; height: 38px; border-radius: 8px; overflow: hidden; flex-shrink: 0; background: #0f172a; border: 1px solid rgba(255,255,255,0.08);">
+                  <img src="/assets/blue-beat-logo-3.png" alt="Euphoric Distraction" style="width: 100%; height: 100%; object-fit: cover;">
+                </div>
+                <div class="bb-row-info">
+                  <h4 class="bb-row-title">Euphoric Distraction</h4>
+                  <div class="bb-row-genre">Alexander Blue · <span style="color: var(--bb-cyan-bright); font-weight: 600;">Cinematic Electronica</span> · 124 BPM · F# Minor</div>
+                </div>
+              </div>
+              <div class="bb-row-right">
+                <span class="bb-row-tag">Full Stems Available</span>
+                <span class="bb-row-dur">4:12</span>
+                <button type="button" class="bb-row-license-btn" data-track-id="3" data-track-title="Euphoric Distraction" title="Inquire about sync licensing for Euphoric Distraction">
+                  Inquire / License ↗
+                </button>
+              </div>
+            </div>
+            <div class="bb-track-row " data-id="4" data-category="electronic">
+              <div class="bb-row-left">
+                <span class="bb-row-num">05</span>
+                <button type="button" class="bb-row-play-btn" aria-label="Play or Pause Open Wide">
+                  <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><polygon points="6 4 20 12 6 20 6 4"></polygon></svg>
+                </button>
+                <div style="width: 38px; height: 38px; border-radius: 8px; overflow: hidden; flex-shrink: 0; background: #0f172a; border: 1px solid rgba(255,255,255,0.08);">
+                  <img src="/assets/blue-beat-logo-3.png" alt="Open Wide" style="width: 100%; height: 100%; object-fit: cover;">
+                </div>
+                <div class="bb-row-info">
+                  <h4 class="bb-row-title">Open Wide</h4>
+                  <div class="bb-row-genre">Alexander Blue · <span style="color: var(--bb-cyan-bright); font-weight: 600;">Alternative Electronic</span> · 110 BPM · C Minor</div>
+                </div>
+              </div>
+              <div class="bb-row-right">
+                <span class="bb-row-tag">Instrumental Available</span>
+                <span class="bb-row-dur">3:58</span>
+                <button type="button" class="bb-row-license-btn" data-track-id="4" data-track-title="Open Wide" title="Inquire about sync licensing for Open Wide">
+                  Inquire / License ↗
+                </button>
+              </div>
+            </div>
+            <div class="bb-track-row " data-id="5" data-category="pop">
+              <div class="bb-row-left">
+                <span class="bb-row-num">06</span>
+                <button type="button" class="bb-row-play-btn" aria-label="Play or Pause Rendezvous in Blue">
+                  <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><polygon points="6 4 20 12 6 20 6 4"></polygon></svg>
+                </button>
+                <div style="width: 38px; height: 38px; border-radius: 8px; overflow: hidden; flex-shrink: 0; background: #0f172a; border: 1px solid rgba(255,255,255,0.08);">
+                  <img src="/assets/blue-beat-logo-3.png" alt="Rendezvous in Blue" style="width: 100%; height: 100%; object-fit: cover;">
+                </div>
+                <div class="bb-row-info">
+                  <h4 class="bb-row-title">Rendezvous in Blue</h4>
+                  <div class="bb-row-genre">Alexander Blue · <span style="color: var(--bb-cyan-bright); font-weight: 600;">Lounge Jazz / Neo-Soul</span> · 88 BPM · Bb Major</div>
+                </div>
+              </div>
+              <div class="bb-row-right">
+                <span class="bb-row-tag">Full Stems Available</span>
+                <span class="bb-row-dur">4:00</span>
+                <button type="button" class="bb-row-license-btn" data-track-id="5" data-track-title="Rendezvous in Blue" title="Inquire about sync licensing for Rendezvous in Blue">
+                  Inquire / License ↗
+                </button>
+              </div>
+            </div>
+            <div class="bb-track-row " data-id="6" data-category="electronic">
+              <div class="bb-row-left">
+                <span class="bb-row-num">07</span>
+                <button type="button" class="bb-row-play-btn" aria-label="Play or Pause Left At Luscious">
+                  <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><polygon points="6 4 20 12 6 20 6 4"></polygon></svg>
+                </button>
+                <div style="width: 38px; height: 38px; border-radius: 8px; overflow: hidden; flex-shrink: 0; background: #0f172a; border: 1px solid rgba(255,255,255,0.08);">
+                  <img src="/assets/blue-beat-logo-3.png" alt="Left At Luscious" style="width: 100%; height: 100%; object-fit: cover;">
+                </div>
+                <div class="bb-row-info">
+                  <h4 class="bb-row-title">Left At Luscious</h4>
+                  <div class="bb-row-genre">Alexander Blue · <span style="color: var(--bb-cyan-bright); font-weight: 600;">Deep House / Chillout</span> · 122 BPM · G Minor</div>
+                </div>
+              </div>
+              <div class="bb-row-right">
+                <span class="bb-row-tag">Full Stems Available</span>
+                <span class="bb-row-dur">4:02</span>
+                <button type="button" class="bb-row-license-btn" data-track-id="6" data-track-title="Left At Luscious" title="Inquire about sync licensing for Left At Luscious">
+                  Inquire / License ↗
+                </button>
+              </div>
+            </div>
+            <div class="bb-track-row " data-id="7" data-category="electronic">
+              <div class="bb-row-left">
+                <span class="bb-row-num">08</span>
+                <button type="button" class="bb-row-play-btn" aria-label="Play or Pause Skin & Sweat">
+                  <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><polygon points="6 4 20 12 6 20 6 4"></polygon></svg>
+                </button>
+                <div style="width: 38px; height: 38px; border-radius: 8px; overflow: hidden; flex-shrink: 0; background: #0f172a; border: 1px solid rgba(255,255,255,0.08);">
+                  <img src="/assets/blue-beat-logo-3.png" alt="Skin & Sweat" style="width: 100%; height: 100%; object-fit: cover;">
+                </div>
+                <div class="bb-row-info">
+                  <h4 class="bb-row-title">Skin & Sweat</h4>
+                  <div class="bb-row-genre">Alexander Blue · <span style="color: var(--bb-cyan-bright); font-weight: 600;">Dark Synthwave</span> · 118 BPM · D Minor</div>
+                </div>
+              </div>
+              <div class="bb-row-right">
+                <span class="bb-row-tag">Full Stems Available</span>
+                <span class="bb-row-dur">3:30</span>
+                <button type="button" class="bb-row-license-btn" data-track-id="7" data-track-title="Skin & Sweat" title="Inquire about sync licensing for Skin & Sweat">
+                  Inquire / License ↗
+                </button>
+              </div>
+            </div>
+            <div class="bb-track-row " data-id="8" data-category="funk">
+              <div class="bb-row-left">
+                <span class="bb-row-num">09</span>
+                <button type="button" class="bb-row-play-btn" aria-label="Play or Pause Don't Lose Your Groove">
+                  <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><polygon points="6 4 20 12 6 20 6 4"></polygon></svg>
+                </button>
+                <div style="width: 38px; height: 38px; border-radius: 8px; overflow: hidden; flex-shrink: 0; background: #0f172a; border: 1px solid rgba(255,255,255,0.08);">
+                  <img src="/assets/blue-beat-logo-3.png" alt="Don't Lose Your Groove" style="width: 100%; height: 100%; object-fit: cover;">
+                </div>
+                <div class="bb-row-info">
+                  <h4 class="bb-row-title">Don't Lose Your Groove</h4>
+                  <div class="bb-row-genre">Alexander Blue · <span style="color: var(--bb-cyan-bright); font-weight: 600;">Nu-Disco / Dance</span> · 120 BPM · A Minor</div>
+                </div>
+              </div>
+              <div class="bb-row-right">
+                <span class="bb-row-tag">Full Stems Available</span>
+                <span class="bb-row-dur">3:08</span>
+                <button type="button" class="bb-row-license-btn" data-track-id="8" data-track-title="Don't Lose Your Groove" title="Inquire about sync licensing for Don't Lose Your Groove">
+                  Inquire / License ↗
+                </button>
+              </div>
+            </div>
+            <div class="bb-track-row " data-id="9" data-category="cinematic">
+              <div class="bb-row-left">
+                <span class="bb-row-num">10</span>
+                <button type="button" class="bb-row-play-btn" aria-label="Play or Pause End of a Dream">
+                  <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><polygon points="6 4 20 12 6 20 6 4"></polygon></svg>
+                </button>
+                <div style="width: 38px; height: 38px; border-radius: 8px; overflow: hidden; flex-shrink: 0; background: #0f172a; border: 1px solid rgba(255,255,255,0.08);">
+                  <img src="/assets/grand_piano_scoring.jpg" alt="End of a Dream" style="width: 100%; height: 100%; object-fit: cover;">
+                </div>
+                <div class="bb-row-info">
+                  <h4 class="bb-row-title">End of a Dream</h4>
+                  <div class="bb-row-genre">Alexander Blue · <span style="color: var(--bb-cyan-bright); font-weight: 600;">Neoclassical Minimalist</span> · 68 BPM · C Minor</div>
+                </div>
+              </div>
+              <div class="bb-row-right">
+                <span class="bb-row-tag">Piano & Bass Stems</span>
+                <span class="bb-row-dur">3:50</span>
+                <button type="button" class="bb-row-license-btn" data-track-id="9" data-track-title="End of a Dream" title="Inquire about sync licensing for End of a Dream">
+                  Inquire / License ↗
+                </button>
+              </div>
+            </div>
+            <div class="bb-track-row " data-id="10" data-category="funk">
+              <div class="bb-row-left">
+                <span class="bb-row-num">11</span>
+                <button type="button" class="bb-row-play-btn" aria-label="Play or Pause Spanish Hip-Lo">
+                  <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><polygon points="6 4 20 12 6 20 6 4"></polygon></svg>
+                </button>
+                <div style="width: 38px; height: 38px; border-radius: 8px; overflow: hidden; flex-shrink: 0; background: #0f172a; border: 1px solid rgba(255,255,255,0.08);">
+                  <img src="/assets/blue-beat-logo-3.png" alt="Spanish Hip-Lo" style="width: 100%; height: 100%; object-fit: cover;">
+                </div>
+                <div class="bb-row-info">
+                  <h4 class="bb-row-title">Spanish Hip-Lo</h4>
+                  <div class="bb-row-genre">Alexander Blue · <span style="color: var(--bb-cyan-bright); font-weight: 600;">Lo-Fi Hip-Hop / Flamenco</span> · 84 BPM · E Phrygian</div>
+                </div>
+              </div>
+              <div class="bb-row-right">
+                <span class="bb-row-tag">Full Stems Available</span>
+                <span class="bb-row-dur">3:12</span>
+                <button type="button" class="bb-row-license-btn" data-track-id="10" data-track-title="Spanish Hip-Lo" title="Inquire about sync licensing for Spanish Hip-Lo">
+                  Inquire / License ↗
+                </button>
+              </div>
+            </div>
+            <div class="bb-track-row " data-id="11" data-category="pop">
+              <div class="bb-row-left">
+                <span class="bb-row-num">12</span>
+                <button type="button" class="bb-row-play-btn" aria-label="Play or Pause Speechless Valley Girl">
+                  <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><polygon points="6 4 20 12 6 20 6 4"></polygon></svg>
+                </button>
+                <div style="width: 38px; height: 38px; border-radius: 8px; overflow: hidden; flex-shrink: 0; background: #0f172a; border: 1px solid rgba(255,255,255,0.08);">
+                  <img src="/assets/blue-beat-logo-3.png" alt="Speechless Valley Girl" style="width: 100%; height: 100%; object-fit: cover;">
+                </div>
+                <div class="bb-row-info">
+                  <h4 class="bb-row-title">Speechless Valley Girl</h4>
+                  <div class="bb-row-genre">Alexander Blue · <span style="color: var(--bb-cyan-bright); font-weight: 600;">Indie Pop Instrumental</span> · 96 BPM · F Major</div>
+                </div>
+              </div>
+              <div class="bb-row-right">
+                <span class="bb-row-tag">Full Stems Available</span>
+                <span class="bb-row-dur">3:55</span>
+                <button type="button" class="bb-row-license-btn" data-track-id="11" data-track-title="Speechless Valley Girl" title="Inquire about sync licensing for Speechless Valley Girl">
+                  Inquire / License ↗
+                </button>
+              </div>
+            </div>
+            <div class="bb-track-row " data-id="12" data-category="electronic">
+              <div class="bb-row-left">
+                <span class="bb-row-num">13</span>
+                <button type="button" class="bb-row-play-btn" aria-label="Play or Pause Took a Piece and Played With It">
+                  <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><polygon points="6 4 20 12 6 20 6 4"></polygon></svg>
+                </button>
+                <div style="width: 38px; height: 38px; border-radius: 8px; overflow: hidden; flex-shrink: 0; background: #0f172a; border: 1px solid rgba(255,255,255,0.08);">
+                  <img src="/assets/blue-beat-logo-3.png" alt="Took a Piece and Played With It" style="width: 100%; height: 100%; object-fit: cover;">
+                </div>
+                <div class="bb-row-info">
+                  <h4 class="bb-row-title">Took a Piece and Played With It</h4>
+                  <div class="bb-row-genre">Alexander Blue · <span style="color: var(--bb-cyan-bright); font-weight: 600;">Experimental Glitch Hop</span> · 100 BPM · B Minor</div>
+                </div>
+              </div>
+              <div class="bb-row-right">
+                <span class="bb-row-tag">Stems Available</span>
+                <span class="bb-row-dur">4:05</span>
+                <button type="button" class="bb-row-license-btn" data-track-id="12" data-track-title="Took a Piece and Played With It" title="Inquire about sync licensing for Took a Piece and Played With It">
+                  Inquire / License ↗
+                </button>
+              </div>
+            </div>
+            <div class="bb-track-row " data-id="13" data-category="reggae">
+              <div class="bb-row-left">
+                <span class="bb-row-num">14</span>
+                <button type="button" class="bb-row-play-btn" aria-label="Play or Pause 11:59 PM Dub">
+                  <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><polygon points="6 4 20 12 6 20 6 4"></polygon></svg>
+                </button>
+                <div style="width: 38px; height: 38px; border-radius: 8px; overflow: hidden; flex-shrink: 0; background: #0f172a; border: 1px solid rgba(255,255,255,0.08);">
+                  <img src="/assets/blue-beat-logo-3.png" alt="11:59 PM Dub" style="width: 100%; height: 100%; object-fit: cover;">
+                </div>
+                <div class="bb-row-info">
+                  <h4 class="bb-row-title">11:59 PM Dub</h4>
+                  <div class="bb-row-genre">Alexander Blue · <span style="color: var(--bb-cyan-bright); font-weight: 600;">Reggae Dub / Simmer Down</span> · 76 BPM · G Minor</div>
+                </div>
+              </div>
+              <div class="bb-row-right">
+                <span class="bb-row-tag">Dub Stem Available</span>
+                <span class="bb-row-dur">3:40</span>
+                <button type="button" class="bb-row-license-btn" data-track-id="13" data-track-title="11:59 PM Dub" title="Inquire about sync licensing for 11:59 PM Dub">
+                  Inquire / License ↗
+                </button>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Studio Rate & Project Estimator Funnel -->
+    <section id="project-estimator" class="bb-quote-section">
+      <div class="container">
+        
+        <div class="section-header text-center" style="margin-bottom: 40px;">
+          <span class="section-tag" style="background: rgba(6, 182, 212, 0.12); color: var(--bb-cyan-bright); padding: 6px 16px; border-radius: 50px; font-size: 0.78rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.1em; border: 1px solid rgba(6, 182, 212, 0.25);">
+            Project Calculator
+          </span>
+          <h2 class="section-title" style="font-family: 'Outfit', sans-serif; font-size: clamp(2.2rem, 4vw, 3.2rem); font-weight: 800; color: #fff; margin: 16px 0 12px 0;">
+            Transparent Studio Rates &amp; Custom Quotes
+          </h2>
+          <p class="section-subtitle" style="color: var(--bb-text-muted); max-width: 640px; margin: 0 auto; font-size: 1.05rem;">
+            Select your service deliverables below to calculate an instant cost estimate and lock in your studio production schedule.
+          </p>
+        </div>
+
+        <div class="bb-quote-card">
+          <!-- Left: Service Configuration -->
+          <div class="bb-quote-config">
+            <label for="bb-quote-service" style="font-size: 0.85rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; color: var(--bb-cyan);">
+              1. Select Primary Service
+            </label>
+            <select id="bb-quote-service" class="bb-quote-select">
+              <option value="" selected>Choose a primary service (Starts at $0)...</option>
+              <option value="scoring" data-cost="450" data-turnaround="5 - 7 Days">Custom Film &amp; Game Score / Original Composition (Base: $450)</option>
+              <option value="mixing" data-cost="125" data-turnaround="3 - 5 Days">Professional Song Mixing &amp; Stems (Base: $125)</option>
+              <option value="mastering" data-cost="65" data-turnaround="2 - 3 Days">Broadcast &amp; Streaming Mastering (Base: $65)</option>
+              <option value="drone" data-cost="300" data-turnaround="3 - 5 Days">4K Drone Cinematography &amp; Aerial Video Shoot (Base: $300)</option>
+              <option value="ep_package" data-cost="850" data-turnaround="7 - 14 Days">Full EP Production &amp; Mastering Suite (Base: $850)</option>
+            </select>
+
+            <label style="font-size: 0.85rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; color: var(--bb-cyan); display: block; margin-bottom: 12px;">
+              2. Add Project Deliverables &amp; Options
+            </label>
+            <div class="bb-addon-options">
+              <label class="bb-addon-label">
+                <input type="checkbox" class="bb-addon-checkbox" data-name="Instrumental &amp; Stem Pack" data-cost="75">
+                <span>Instrumental &amp; Stems Pack (+$75)</span>
+              </label>
+              <label class="bb-addon-label">
+                <input type="checkbox" class="bb-addon-checkbox" data-name="24-48 Hour Rush Delivery" data-cost="150" data-rush="true">
+                <span>24-48 Hour Rush Delivery (+$150)</span>
+              </label>
+              <label class="bb-addon-label">
+                <input type="checkbox" class="bb-addon-checkbox" data-name="Broadcast Sync Clearance" data-cost="100">
+                <span>Broadcast Sync Clearance (+$100)</span>
+              </label>
+              <label class="bb-addon-label">
+                <input type="checkbox" class="bb-addon-checkbox" data-name="4K Color Grading &amp; Drone Cut" data-cost="125">
+                <span>4K Drone Color Grading &amp; Cut (+$125)</span>
+              </label>
+            </div>
+          </div>
+
+          <!-- Right: Summary & Action -->
+          <div class="bb-quote-summary-box">
+            <div>
+              <span style="font-size: 0.8rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.12em; color: var(--bb-text-muted);">
+                Estimated Project Cost
+              </span>
+              <div class="bb-price-hero" id="bb-quote-total">$0</div>
+              <div class="bb-turnaround-badge">
+                Estimated Turnaround: <span id="bb-quote-turnaround">—</span>
+              </div>
+              <p style="font-size: 0.85rem; line-height: 1.6; color: var(--bb-text-muted); margin: 0 0 20px 0;">
+                Includes unlimited revisions within 14 days, broadcast WAV deliverables, and direct consultation with Alexander Blue.
+              </p>
+            </div>
+
+            <button id="bb-lock-rate-btn" class="bb-btn-primary" style="width: 100%; justify-content: center; cursor: pointer;">
+              <span>Lock In Estimate &amp; Send Brief ↗</span>
+            </button>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Services Section: Creative Suite Ecosystem -->
+    <section id="services">
+      <div class="container">
+        <div class="section-header text-center">
+          <span class="section-tag">Ecosystem &amp; Capabilities</span>
+          <h2 class="section-title">A Complete Creative Suite</h2>
+          <p class="section-subtitle">
+            From bespoke composition and DSP-powered audio mastering to 4K drone cinematography and community broadcasting, explore our creative network.
+          </p>
+        </div>
+
+        <div class="bb-ecosystem-grid">
+          <!-- Card 1: Airtight Audio -->
+          <div class="bb-ecosystem-card">
+            <div>
+              <div class="bb-ecosystem-media">
+                <a href="https://www.airtightaudio.com/" target="_blank" rel="noopener"><img src="/assets/airtight_rack_hero.jpg" alt="Airtight Audio Mastering and Sync Licensing" loading="lazy" /></a>
+              </div>
+              <span class="bb-ecosystem-tag">Audio Engineering &amp; Sync Tech</span>
+              <h3 class="bb-ecosystem-title"><a href="https://www.airtightaudio.com/" target="_blank" rel="noopener" style="color:inherit;text-decoration:none;">Airtight Audio</a></h3>
+              <p class="bb-ecosystem-desc">
+                High-fidelity audio mixing, analog mastering, stem separation, and broadcast sync licensing tagger powered by DSP &amp; WebGPU.
+              </p>
+            </div>
+            <div class="bb-ecosystem-action">
+              <span class="bb-ecosystem-url">airtightaudio.com</span>
+              <a href="https://www.airtightaudio.com/" target="_blank" rel="noopener" class="bb-ecosystem-btn">
+                <span>Visit Airtight Audio</span>
+                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
+              </a>
+            </div>
+          </div>
+
+          <!-- Card 2: Scruffy City Skies -->
+          <div class="bb-ecosystem-card">
+            <div>
+              <div class="bb-ecosystem-media">
+                <a href="https://flyscruffycity.com/" target="_blank" rel="noopener"><img src="/assets/drone_aerial_cinematic_capture_01.jpg" alt="Scruffy City Skies 4K Drone Media" loading="lazy" /></a>
+              </div>
+              <span class="bb-ecosystem-tag">FAA Part 107 Commercial Drone</span>
+              <h3 class="bb-ecosystem-title"><a href="https://flyscruffycity.com/" target="_blank" rel="noopener" style="color:inherit;text-decoration:none;">Scruffy City Skies</a></h3>
+              <p class="bb-ecosystem-desc">
+                Cinematic 4K aerial drone photography, video production, real estate sweeps, and live event coverage across Knoxville and the Great Smoky Mountains.
+              </p>
+            </div>
+            <div class="bb-ecosystem-action">
+              <span class="bb-ecosystem-url">flyscruffycity.com</span>
+              <a href="https://flyscruffycity.com/" target="_blank" rel="noopener" class="bb-ecosystem-btn">
+                <span>Explore Drone Media</span>
+                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
+              </a>
+            </div>
+          </div>
+
+          <!-- Card 3: Simmer Down Central -->
+          <div class="bb-ecosystem-card">
+            <div>
+              <div class="bb-ecosystem-media">
+                <a href="https://simmerdowncentral.com/" target="_blank" rel="noopener"><img src="/assets/camp_navarro_band_stage.jpg" alt="Simmer Down Central Radio and Podcast" loading="lazy" /></a>
+              </div>
+              <span class="bb-ecosystem-tag">Radio Broadcast &amp; Podcast</span>
+              <h3 class="bb-ecosystem-title"><a href="https://simmerdowncentral.com/" target="_blank" rel="noopener" style="color:inherit;text-decoration:none;">Simmer Down Central</a></h3>
+              <p class="bb-ecosystem-desc">
+                Voted #1 Best Podcast in Knoxville's Finest 2026 and 2nd Place Radio Show. Broadcasting weekly on WOZO 103.9 FM People's Radio (formerly WUTK 90.3 FM).
+              </p>
+            </div>
+            <div class="bb-ecosystem-action">
+              <span class="bb-ecosystem-url">simmerdowncentral.com</span>
+              <a href="https://simmerdowncentral.com/" target="_blank" rel="noopener" class="bb-ecosystem-btn">
+                <span>Listen &amp; Stream</span>
+                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
+              </a>
+            </div>
+          </div>
+
+          <!-- Card 4: Blue Cat Collective -->
+          <div class="bb-ecosystem-card">
+            <div>
+              <div class="bb-ecosystem-media">
+                <a href="https://bluecatcollective.com/" target="_blank" rel="noopener"><img src="/assets/blue_beat_dj_cat_mascot.jpg" alt="Blue Cat Collective Creative Arts" loading="lazy" /></a>
+              </div>
+              <span class="bb-ecosystem-tag">Creative Arts &amp; Community</span>
+              <h3 class="bb-ecosystem-title"><a href="https://bluecatcollective.com/" target="_blank" rel="noopener" style="color:inherit;text-decoration:none;">Blue Cat Collective</a></h3>
+              <p class="bb-ecosystem-desc">
+                Independent artist collective, custom merchandise, digital audio tools, and community-driven creative projects championing independent and LGBTQ+ talent.
+              </p>
+            </div>
+            <div class="bb-ecosystem-action">
+              <span class="bb-ecosystem-url">bluecatcollective.com</span>
+              <a href="https://bluecatcollective.com/" target="_blank" rel="noopener" class="bb-ecosystem-btn">
+                <span>Visit Collective</span>
+                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Trust & Affiliation grid -->
+    <section id="trust-banner" class="trust-banner-section reveal-on-scroll">
+      <div class="container text-center">
+        <p style="font-size: 0.8rem; letter-spacing: 2px; text-transform: uppercase; color: var(--text-muted); margin-bottom: 24px; font-weight: 600;">Trusted by Brands &amp; Communities Across Tennessee</p>
+        <div class="trust-logos-grid">
+          <div class="trust-logo">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="2"></circle><path d="M16.24 7.76a6 6 0 0 1 0 8.49m-8.48-.01a6 6 0 0 1 0-8.49m11.31-2.82a10 10 0 0 1 0 14.14m-14.14 0a10 10 0 0 1 0-14.14"></path></svg>
+            <span>WOZO 103.9 FM People's Radio</span>
+          </div>
+          <div class="trust-logo">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 2 7 12 12 22 7 12 2"></polygon><polyline points="2 17 12 22 22 17"></polyline><polyline points="2 12 12 17 22 12"></polyline></svg>
+            <span>Scruffy City Skies</span>
+          </div>
+          <div class="trust-logo">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="7"></circle><polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"></polyline></svg>
+            <span>Simmer Down Central</span>
+          </div>
+          <div class="trust-logo">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><line x1="4" y1="21" x2="4" y2="14"></line><line x1="4" y1="10" x2="4" y2="3"></line><line x1="12" y1="21" x2="12" y2="12"></line><line x1="12" y1="8" x2="12" y2="3"></line><line x1="20" y1="21" x2="20" y2="16"></line><line x1="20" y1="12" x2="20" y2="3"></line></svg>
+            <span>Airtight Audio</span>
+          </div>
+          <div class="trust-logo">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
+            <span>Blue Cat Collective</span>
+          </div>
+          <div class="trust-logo">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+            <span>LGBTQ+ Welcoming Space</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Unified Media & Photography Portfolio -->
+    <section id="portfolio">
+      <div class="container">
+        <div class="section-header text-center reveal-on-scroll" style="margin-bottom: 40px;">
+          <span class="section-tag">Showcase</span>
+          <h2 class="section-title">Portfolio</h2>
+          <p class="section-subtitle">
+            Explore our curated works of cinematic music videos, aerial drone coverage, and high-fidelity session photography.
+          </p>
+          <div class="portfolio-header-ctas" style="margin-top: 20px; display: flex; gap: 12px; justify-content: center;">
+            <a href="#contact" class="btn btn-primary btn-sm">Start Your Project</a>
+            <a href="https://calendly.com/alexanderblue/30min" target="_blank" rel="noopener" class="btn btn-secondary btn-sm">Book Studio Tour</a>
+          </div>
+        </div>
+
+        <!-- Portfolio Slider Wrapper -->
+        <div class="portfolio-slider-container reveal-on-scroll">
+          <div class="portfolio-slider" id="portfolio-slider">
+            <!-- Video Card 1 -->
+            <div class="portfolio-item glass-card" data-category="video" data-tilt>
+              <div class="portfolio-media-box">
+                <video src="/assets/ME LISTENING TO MUSIC VIDEO.mp4" loop muted playsinline autoplay></video>
+                <div class="media-overlay">
+                  <span class="play-icon">
+                    <svg viewBox="0 0 24 24" width="28" height="28" fill="currentColor"><polygon points="6 4 20 12 6 20 6 4"></polygon></svg>
+                  </span>
+                </div>
+              </div>
+              <div class="portfolio-info">
+                <span class="item-tag">Video Production</span>
+                <h3>Studio Production Workflow</h3>
+                <p>Behind-the-scenes recording session at Blue Beat Studio.</p>
+              </div>
+            </div>
+
+            <!-- Video Card 2 -->
+            <div class="portfolio-item glass-card" data-category="video" data-tilt>
+              <div class="portfolio-media-box">
+                <video src="/assets/dream_two_dj_s_in_the_radio_station_.mp4" loop muted playsinline autoplay></video>
+                <div class="media-overlay">
+                  <span class="play-icon">
+                    <svg viewBox="0 0 24 24" width="28" height="28" fill="currentColor"><polygon points="6 4 20 12 6 20 6 4"></polygon></svg>
+                  </span>
+                </div>
+              </div>
+              <div class="portfolio-info">
+                <span class="item-tag">Radio Broadcast</span>
+                <h3>Simmer Down Radio Set</h3>
+                <p>DJ Crowley &amp; Your Boy Blue broadcasting on WOZO 103.9 FM People's Radio (formerly WUTK 90.3 FM).</p>
+              </div>
+            </div>
+
+            <!-- Drone Showcase Link Card -->
+            <div class="portfolio-item glass-card" data-tilt>
+              <div class="portfolio-media-box">
+                <img src="/assets/drone_aerial_cinematic_capture_01.jpg" alt="Scruffy City Skies Drone Imaging" style="object-fit: cover; width: 100%; height: 100%;">
+                <div class="media-overlay visit-link-overlay" style="opacity: 1; background: rgba(7, 10, 19, 0.7); display: flex; align-items: center; justify-content: center; pointer-events: auto;">
+                  <a href="https://flyscruffycity.com" target="_blank" rel="noopener" class="btn btn-secondary btn-sm" style="pointer-events: auto; z-index: 10;">Visit Scruffy City Skies &rarr;</a>
+                </div>
+              </div>
+              <div class="portfolio-info">
+                <span class="item-tag">Aerial Drone</span>
+                <h3>Scruffy City Skies Showcase</h3>
+                <p>FAA Part 107 licensed drone videography covering Knoxville &amp; East TN.</p>
+              </div>
+            </div>
+
+            <!-- Studio Photo 1: Classical Grand Piano Scoring -->
+            <div class="portfolio-item glass-card" data-tilt>
+              <div class="portfolio-media-box">
+                <img src="/assets/grand_piano_scoring.jpg" alt="Concert grand piano recording session for soundtrack composition." class="gallery-img">
+                <div class="media-overlay">
+                  <span class="zoom-icon">
+                    <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+                  </span>
+                </div>
+              </div>
+              <div class="portfolio-info">
+                <span class="item-tag">Composition</span>
+                <h3>Grand Piano Scoring</h3>
+                <p>Acoustic grand piano composition and tracking session at Blue Beat Studio.</p>
+              </div>
+            </div>
+
+            <!-- Studio Photo 2: Pro Studio Console -->
+            <div class="portfolio-item glass-card" data-tilt>
+              <div class="portfolio-media-box">
+                <img src="/assets/pro_studio_console.jpg" alt="Professional studio console closeup focusing on analog faders and preamp hardware." class="gallery-img">
+                <div class="media-overlay">
+                  <span class="zoom-icon">
+                    <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+                  </span>
+                </div>
+              </div>
+              <div class="portfolio-info">
+                <span class="item-tag">Engineering</span>
+                <h3>Analog Mastering Console</h3>
+                <p>High-fidelity analog signal routing, outboard compressors, and precision master EQ.</p>
+              </div>
+            </div>
+
+            <!-- Drone Photo 1: Smoky Mountains Aerial Sweep -->
+            <div class="portfolio-item glass-card" data-category="drone" data-tilt>
+              <div class="portfolio-media-box">
+                <img src="/assets/drone_cinematic_landscape.jpg" alt="High-altitude 4K drone cinematography overlooking Great Smoky Mountain ridge lines." class="gallery-img">
+                <div class="media-overlay">
+                  <span class="zoom-icon">
+                    <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+                  </span>
+                </div>
+              </div>
+              <div class="portfolio-info">
+                <span class="item-tag">Drone Cinematography</span>
+                <h3>Smoky Mountains Aerial Sweep</h3>
+                <p>4K HDR cinematic drone capture across misty East Tennessee mountain ranges.</p>
+              </div>
+            </div>
+
+            <!-- Drone Photo 2: Mountain Architecture & Estate -->
+            <div class="portfolio-item glass-card" data-tilt>
+              <div class="portfolio-media-box">
+                <img src="/assets/drone_aerial_cinematic_capture_02.jpg" alt="Aerial photography of luxury estate architecture in the Great Smoky Mountains." class="gallery-img">
+                <div class="media-overlay">
+                  <span class="zoom-icon">
+                    <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+                  </span>
+                </div>
+              </div>
+              <div class="portfolio-info">
+                <span class="item-tag">Drone Photography</span>
+                <h3>Foothills Estate Sweep</h3>
+                <p>Commercial architectural drone imagery capturing scenic East Tennessee properties.</p>
+              </div>
+            </div>
+
+            <!-- Drone Photo 3: Valley & Forest Canopy -->
+            <div class="portfolio-item glass-card" data-tilt>
+              <div class="portfolio-media-box">
+                <img src="/assets/drone_aerial_cinematic_capture_03.jpg" alt="Aerial drone view of East Tennessee river valley and forest canopy." class="gallery-img">
+                <div class="media-overlay">
+                  <span class="zoom-icon">
+                    <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+                  </span>
+                </div>
+              </div>
+              <div class="portfolio-info">
+                <span class="item-tag">Drone Cinematography</span>
+                <h3>Forest Canopy &amp; Waterway</h3>
+                <p>Dynamic low-altitude flight paths weaving through lush East Tennessee nature corridors.</p>
+              </div>
+            </div>
+
+            <!-- Drone Photo 4: Golden Hour Sunset Vista -->
+            <div class="portfolio-item glass-card" data-tilt>
+              <div class="portfolio-media-box">
+                <img src="/assets/drone_aerial_cinematic_capture_04.jpg" alt="Golden hour sunset aerial vista overlooking East Tennessee horizon." class="gallery-img">
+                <div class="media-overlay">
+                  <span class="zoom-icon">
+                    <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+                  </span>
+                </div>
+              </div>
+              <div class="portfolio-info">
+                <span class="item-tag">Drone Photography</span>
+                <h3>Golden Hour Vista</h3>
+                <p>Dramatic warm illumination across the Great Smoky Mountain horizon line.</p>
+              </div>
+            </div>
+
+            
+            <!-- Event Photography Card 1 -->
+            <div class="portfolio-item glass-card" data-category="event" data-tilt>
+              <div class="portfolio-media-box">
+                <img src="/assets/live_event_photography_shot_01.jpg" alt="2nd Place in Knoxville: Live festival concert stage atmosphere." class="gallery-img">
+                <div class="media-overlay">
+                  <span class="zoom-icon">
+                    <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+                  </span>
+                </div>
+              </div>
+              <div class="portfolio-info">
+                <span class="item-tag">Award-Winning Event Photography</span>
+                <h3>Festival Stage Atmosphere</h3>
+                <p>2nd Place Knoxville Award: High-energy live festival lighting and crowd connection.</p>
+              </div>
+            </div>
+
+            <!-- Event Photography Card 2 -->
+            <div class="portfolio-item glass-card" data-category="event" data-tilt>
+              <div class="portfolio-media-box">
+                <img src="/assets/live_event_photography_shot_02.jpg" alt="2nd Place in Knoxville: Live soundstage performance in vibrant lighting." class="gallery-img">
+                <div class="media-overlay">
+                  <span class="zoom-icon">
+                    <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+                  </span>
+                </div>
+              </div>
+              <div class="portfolio-info">
+                <span class="item-tag">Award-Winning Event Photography</span>
+                <h3>Live Soundstage Focus</h3>
+                <p>Dynamic stage presence and high-intensity festival performance capture.</p>
+              </div>
+            </div>
+
+            <!-- Event Photography Card 3 -->
+            <div class="portfolio-item glass-card" data-category="event" data-tilt>
+              <div class="portfolio-media-box">
+                <img src="/assets/live_event_photography_shot_03.jpg" alt="2nd Place in Knoxville: Crisp low-light concert photography." class="gallery-img">
+                <div class="media-overlay">
+                  <span class="zoom-icon">
+                    <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+                  </span>
+                </div>
+              </div>
+              <div class="portfolio-info">
+                <span class="item-tag">Award-Winning Event Photography</span>
+                <h3>Concert Performance In Focus</h3>
+                <p>Crisp low-light concert photography capturing authentic musical emotion.</p>
+              </div>
+            </div>
+
+            <!-- Event Photography Card 4 -->
+            <div class="portfolio-item glass-card" data-category="event" data-tilt>
+              <div class="portfolio-media-box">
+                <img src="/assets/live_event_photography_shot_04.jpg" alt="2nd Place in Knoxville: Vibrant color balance and atmospheric festival staging." class="gallery-img">
+                <div class="media-overlay">
+                  <span class="zoom-icon">
+                    <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+                  </span>
+                </div>
+              </div>
+              <div class="portfolio-info">
+                <span class="item-tag">Award-Winning Event Photography</span>
+                <h3>Festival Light Columns</h3>
+                <p>Vibrant color balance and atmospheric festival staging in East Tennessee.</p>
+              </div>
+            </div>
+
+            <!-- Event Photography Card 5 -->
+            <div class="portfolio-item glass-card" data-category="event" data-tilt>
+              <div class="portfolio-media-box">
+                <img src="/assets/live_event_photography_shot_05.jpg" alt="2nd Place in Knoxville: Capturing the heartbeat and communal spirit of live music events." class="gallery-img">
+                <div class="media-overlay">
+                  <span class="zoom-icon">
+                    <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+                  </span>
+                </div>
+              </div>
+              <div class="portfolio-info">
+                <span class="item-tag">Award-Winning Event Photography</span>
+                <h3>Crowd Energy &amp; Live Vibe</h3>
+                <p>Capturing the heartbeat and communal spirit of live music events.</p>
+              </div>
+            </div>
+<!-- Photo Card 7: Alexander Blue Live on Stage -->
+            <div class="portfolio-item glass-card" data-tilt>
+              <div class="portfolio-media-box">
+                <img src="/assets/alexander_blue_live_stage.jpg" alt="Alexander Blue performing live with Stratocaster at Camp Navarro redwood festival." class="gallery-img">
+                <div class="media-overlay">
+                  <span class="zoom-icon">
+                    <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+                  </span>
+                </div>
+              </div>
+              <div class="portfolio-info">
+                <span class="item-tag">Live Performance</span>
+                <h3>Alexander Blue Live on Stage</h3>
+                <p>Frontman energy and Stratocaster leads under the California redwoods canopy.</p>
+              </div>
+            </div>
+
+            <!-- Photo Card 8: Camp Navarro Main Stage -->
+            <div class="portfolio-item glass-card" data-tilt>
+              <div class="portfolio-media-box">
+                <img src="/assets/camp_navarro_band_stage.jpg" alt="Full band festival stage set under warm amber light columns at Camp Navarro." class="gallery-img">
+                <div class="media-overlay">
+                  <span class="zoom-icon">
+                    <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+                  </span>
+                </div>
+              </div>
+              <div class="portfolio-info">
+                <span class="item-tag">Festival Production</span>
+                <h3>Camp Navarro Main Stage</h3>
+                <p>Full band arrangement framed by golden vertical light columns and a roaring audience.</p>
+              </div>
+            </div>
+
+            <!-- Photo Card 9: Live Drummer & Hybrid Percussion -->
+            <div class="portfolio-item glass-card" data-tilt>
+              <div class="portfolio-media-box">
+                <img src="/assets/live_drummer_purple_neon.jpg" alt="Live drummer performance with hybrid acoustic kit and Roland percussion electronics." class="gallery-img">
+                <div class="media-overlay">
+                  <span class="zoom-icon">
+                    <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+                  </span>
+                </div>
+              </div>
+              <div class="portfolio-info">
+                <span class="item-tag">Stage Photography</span>
+                <h3>Percussion &amp; Hybrid Kit</h3>
+                <p>High-velocity drumming and electronic trigger pads captured under ultraviolet stage lights.</p>
+              </div>
+            </div>
+
+            <!-- Photo Card 10: Redwood Forest Amphitheater -->
+            <div class="portfolio-item glass-card" data-tilt>
+              <div class="portfolio-media-box">
+                <img src="/assets/camp_navarro_redwoods_crowd.jpg" alt="Daylight crowd cheering under towering California redwood trees at Camp Navarro." class="gallery-img">
+                <div class="media-overlay">
+                  <span class="zoom-icon">
+                    <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+                  </span>
+                </div>
+              </div>
+              <div class="portfolio-info">
+                <span class="item-tag">Festival Crowds</span>
+                <h3>Redwood Forest Amphitheater</h3>
+                <p>Daylight gathering nestled in the ancient redwoods with hands-in-the-air crowd energy.</p>
+              </div>
+            </div>
+
+            <!-- Photo Card 11: Night Stage & Illuminated Canopy -->
+            <div class="portfolio-item glass-card" data-tilt>
+              <div class="portfolio-media-box">
+                <img src="/assets/camp_navarro_night_lights.jpg" alt="Atmospheric nighttime live performance with glowing stage and illuminated redwood tree trunk." class="gallery-img">
+                <div class="media-overlay">
+                  <span class="zoom-icon">
+                    <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+                  </span>
+                </div>
+              </div>
+              <div class="portfolio-info">
+                <span class="item-tag">Live Visuals</span>
+                <h3>Night Stage &amp; Lit Canopy</h3>
+                <p>Evening festival headline set with glowing visuals and towering illuminated timber.</p>
+              </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="testimonials-section">
+      <div class="container">
+        <div class="section-header text-center reveal-on-scroll">
+          <span class="section-tag">Reviews</span>
+          <h2 class="section-title">What Clients Say</h2>
+          <p class="section-subtitle">
+            Don't just take our word for it. Read honest reviews from the musicians, podcasters, and creators who produce at Blue Beat.
+          </p>
+        </div>
+        
+        <div class="testimonials-grid reveal-on-scroll">
+          <div class="testimonial-card glass-card">
+            <div class="testimonial-stars">★★★★★</div>
+            <p class="testimonial-quote">"Blue Beat Productions transformed my ideas into a masterpiece. Their attention to detail and creative approach exceeded my expectations."</p>
+            <div class="testimonial-client">
+              <span class="client-name">Sarah M.</span>
+              <span class="client-role">Singer-Songwriter</span>
+            </div>
+          </div>
+          
+          <div class="testimonial-card glass-card">
+            <div class="testimonial-stars">★★★★★</div>
+            <p class="testimonial-quote">"Professional, reliable, and incredibly talented. The team made the whole music production process smooth and enjoyable."</p>
+            <div class="testimonial-client">
+              <span class="client-name">Marcus T.</span>
+              <span class="client-role">Independent Artist</span>
+            </div>
+          </div>
+          
+          <div class="testimonial-card glass-card">
+            <div class="testimonial-stars">★★★★★</div>
+            <p class="testimonial-quote">"Blue is so skilled with many things from videography, to music production. Highly recommend. One stop shop for editing my original song while helping me shoot the video too!"</p>
+            <div class="testimonial-client">
+              <span class="client-name">Jessie K.</span>
+              <span class="client-role">Vocalist & Video Client</span>
+            </div>
+          </div>
+          
+          <div class="testimonial-card glass-card">
+            <div class="testimonial-stars">★★★★★</div>
+            <p class="testimonial-quote">"Blue is one of the best producers I’ve worked with so far musically. He has such an ear for beauty and magick and shares his light so beautifully with others. I love working with him."</p>
+            <div class="testimonial-client">
+              <span class="client-name">Amelia D.</span>
+              <span class="client-role">Collaborating Artist</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+
+
+
+    <!-- Founder Spotlight Section -->
+    <section id="about">
+      <div class="container about-container">
+        <div class="about-visual reveal-on-scroll">
+          <div class="visual-wrapper founder-card glass-card" style="aspect-ratio: 4/5; height: auto; overflow: hidden; position: relative;">
+            <img src="/assets/alexander_blue_portrait.jpg" alt="Alexander Blue - Classical Pianist, Producer & Founder" class="founder-portrait" style="width: 100%; height: 100%; object-fit: cover; object-position: center 15%; z-index: 1; position: absolute; top: 0; left: 0; display: block;">
+            <div class="founder-roles" style="position: absolute; top: 20px; left: 20px; right: 20px; display: flex; flex-wrap: wrap; gap: 8px; z-index: 2;">
+              <span class="role-tag"><svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" style="vertical-align:middle;margin-right:4px;"><rect x="2" y="5" width="20" height="14" rx="2"></rect><line x1="6" y1="5" x2="6" y2="13"></line><line x1="10" y1="5" x2="10" y2="13"></line><line x1="14" y1="5" x2="14" y2="13"></line><line x1="18" y1="5" x2="18" y2="13"></line></svg>Classical Pianist</span>
+              <span class="role-tag"><svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" style="vertical-align:middle;margin-right:4px;"><path d="M3 18v-6a9 9 0 0 1 18 0v6"></path><path d="M21 19a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3zM3 19a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3z"></path></svg>Music Producer</span>
+              <span class="role-tag"><svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" style="vertical-align:middle;margin-right:4px;"><polygon points="23 7 16 12 23 17 23 7"></polygon><rect x="1" y="5" width="15" height="14" rx="2" ry="2"></rect></svg>Visual Artist</span>
+              <span class="role-tag"><svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" style="vertical-align:middle;margin-right:4px;"><polygon points="12 2 2 7 12 12 22 7 12 2"></polygon><polyline points="2 17 12 22 22 17"></polyline><polyline points="2 12 12 17 22 12"></polyline></svg>Drone Pilot</span>
+              <span class="role-tag"><svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" style="vertical-align:middle;margin-right:4px;"><rect x="5" y="2" width="14" height="20" rx="2" ry="2"></rect><line x1="12" y1="18" x2="12.01" y2="18"></line></svg>App Developer</span>
+              <span class="role-tag"><svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" style="vertical-align:middle;margin-right:4px;"><circle cx="12" cy="12" r="2"></circle><path d="M16.24 7.76a6 6 0 0 1 0 8.49m-8.48-.01a6 6 0 0 1 0-8.49m11.31-2.82a10 10 0 0 1 0 14.14m-14.14 0a10 10 0 0 1 0-14.14"></path></svg>Radio Host</span>
+            </div>
+            <div class="signature-box" style="position: absolute; bottom: 0; left: 0; right: 0; background: linear-gradient(to top, rgba(7, 10, 19, 0.95) 45%, rgba(7, 10, 19, 0.6) 75%, transparent 100%); padding: 24px; z-index: 2; border-top: none;">
+              <p class="quote">"Sound isn't just waves. It is memory, feeling, and cinematic impact."</p>
+              <p class="author">— Alexander Blue, Founder</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-content reveal-on-scroll">
+          <span class="section-tag" style="margin-top: 0; padding-top: 0; line-height: 1; display: inline-block;">The Artist</span>
+          <h2 class="section-title" style="margin-top: 8px;">Behind the Keys: Alexander Blue</h2>
+          <p class="about-intro">
+            A classically trained pianist, visual artist, app developer, award-winning DJ, and FAA-certified drone pilot with over 30 years of experience shaping soundscapes.
+          </p>
+          <div class="about-text">
+            <p>
+              Alexander Blue established Blue Beat Productions in Knoxville, TN to bridge the gap between classical composition and high-end digital media. His creative influences range from the jazz improvisation of Herbie Hancock to the cinematic melodies of Ludovico Einaudi. Beyond the studio, he co-hosts Simmer Down Central on WOZO Knoxville 103.9 FM People's Radio (formerly WUTK 90.3 FM) — a reggae and world music broadcast voted #1 Best Podcast in Knoxville's Finest 2026, alongside 2nd Place awards for Radio Show and Event Photography.
+            </p>
+            <p>
+              Alexander also founded Scruffy City Skies, an FAA Part 107 certified drone videography company serving Greater East Tennessee. As a developer, he built the Resonant and Anomaly Watch apps, bringing his audio expertise to mobile platforms. The studio operates under a strong core ethos: supporting independent musicians, creators, and LGBTQ+ artists in a welcoming, inclusive space.
+            </p>
+          </div>
+          <div class="about-stats">
+            <div class="stat-item">
+              <span class="stat-num">30+</span>
+              <span class="stat-label">Years Experience</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-num">#1</span>
+              <span class="stat-label">Best DJ &amp; Podcast</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-num">2nd</span>
+              <span class="stat-label">Photography &amp; Radio</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive FAQ Section -->
+    <section id="faq">
+      <div class="container">
+        <div class="section-header text-center reveal-on-scroll">
+          <span class="section-tag">Common Objections Handled</span>
+          <h2 class="section-title">Frequently Asked Questions</h2>
+          <p class="section-subtitle">
+            Get quick answers regarding timelines, rights ownership, remote collaboration, and session scheduling details.
+          </p>
+        </div>
+
+        <div class="faq-grid reveal-on-scroll">
+          <!-- FAQ Item 1 -->
+          <div class="faq-card">
+            <div class="faq-header">
+              <h3 class="faq-question">What is your typical production timeline?</h3>
+              <div class="faq-icon-wrapper">
+                <svg viewBox="0 0 24 24" width="14" height="14" stroke="currentColor" stroke-width="2.5" fill="none"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg>
+              </div>
+            </div>
+            <div class="faq-body">
+              <div class="faq-content">
+                Single-track projects usually take 1–2 weeks depending on revisions and deliverables. Larger projects like EPs, albums, podcast packages, and video work are scheduled in phases with clear milestones and review points.
+              </div>
+            </div>
+          </div>
+
+          <!-- FAQ Item 2 -->
+          <div class="faq-card">
+            <div class="faq-header">
+              <h3 class="faq-question">Do I keep ownership of my music?</h3>
+              <div class="faq-icon-wrapper">
+                <svg viewBox="0 0 24 24" width="14" height="14" stroke="currentColor" stroke-width="2.5" fill="none"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg>
+              </div>
+            </div>
+            <div class="faq-body">
+              <div class="faq-content">
+                For most custom production and composition work, clients retain ownership of their masters and final approved deliverables unless a project includes a separate publishing or sync arrangement. Any shared rights structure is discussed clearly before work begins.
+              </div>
+            </div>
+          </div>
+
+          <!-- FAQ Item 3 -->
+          <div class="faq-card">
+            <div class="faq-header">
+              <h3 class="faq-question">Can we work remotely?</h3>
+              <div class="faq-icon-wrapper">
+                <svg viewBox="0 0 24 24" width="14" height="14" stroke="currentColor" stroke-width="2.5" fill="none"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg>
+              </div>
+            </div>
+            <div class="faq-body">
+              <div class="faq-content">
+                Yes. Remote collaboration is available for production, editing, mixing, mastering, visual planning, and consultation. Files, revisions, and approvals can be handled online without sacrificing quality or communication.
+              </div>
+            </div>
+          </div>
+
+          <!-- FAQ Item 4 -->
+          <div class="faq-card">
+            <div class="faq-header">
+              <h3 class="faq-question">Do you offer sync licensing help?</h3>
+              <div class="faq-icon-wrapper">
+                <svg viewBox="0 0 24 24" width="14" height="14" stroke="currentColor" stroke-width="2.5" fill="none"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg>
+              </div>
+            </div>
+            <div class="faq-body">
+              <div class="faq-content">
+                Yes. Blue Beat Productions offers sync-focused composition and consultation covering music readiness, metadata, stems, instrumental versions, contract awareness, and pitch strategy.
+              </div>
+            </div>
+          </div>
+
+          <!-- FAQ Item 5 -->
+          <div class="faq-card">
+            <div class="faq-header">
+              <h3 class="faq-question">Do you offer payment plans?</h3>
+              <div class="faq-icon-wrapper">
+                <svg viewBox="0 0 24 24" width="14" height="14" stroke="currentColor" stroke-width="2.5" fill="none"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg>
+              </div>
+            </div>
+            <div class="faq-body">
+              <div class="faq-content">
+                Yes. Qualified projects over $500 can be split into staged payments so production can move forward without requiring the full budget upfront.
+              </div>
+            </div>
+          </div>
+
+          <!-- FAQ Item 6 -->
+          <div class="faq-card">
+            <div class="faq-header">
+              <h3 class="faq-question">What kind of clients do you work with?</h3>
+              <div class="faq-icon-wrapper">
+                <svg viewBox="0 0 24 24" width="14" height="14" stroke="currentColor" stroke-width="2.5" fill="none"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg>
+              </div>
+            </div>
+            <div class="faq-body">
+              <div class="faq-content">
+                Blue Beat Productions works with independent artists, podcasters, filmmakers, brands, event clients, and creators who need professional sound, visuals, or licensing-ready deliverables.
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact & Booking Section -->
+    <section id="contact" class="dark-accent-bg">
+      <div class="container contact-container">
+        <div class="contact-info reveal-on-scroll">
+          <span class="section-tag">Booking &amp; Consultation</span>
+          <h2 class="section-title">We'd Love to Hear From You</h2>
+          <p class="section-subtitle">
+            Whether you have a completed demo ready for mastering, an idea for an original film score, or want to discuss your next single over coffee — reach out anytime. We treat every artist with genuine care.
+          </p>
+
+          <div class="info-list">
+            <div class="info-item">
+              <div class="info-icon">
+                <svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="2" fill="none">
+                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                </svg>
+              </div>
+              <div class="info-text">
+                <p class="info-label">Call / Text</p>
+                <a href="tel:8659992449" class="info-link">(865) 999-2449</a>
+              </div>
+            </div>
+
+            <div class="info-item">
+              <div class="info-icon">
+                <svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="2" fill="none">
+                  <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                  <polyline points="22,6 12,13 2,6"></polyline>
+                </svg>
+              </div>
+              <div class="info-text">
+                <p class="info-label">Email Directly</p>
+                <a href="mailto:blue@bluebeatproductions.com" class="info-link">blue@bluebeatproductions.com</a>
+              </div>
+            </div>
+
+            <div class="info-item">
+              <div class="info-icon">
+                <svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="2" fill="none">
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                  <circle cx="12" cy="10" r="3"></circle>
+                </svg>
+              </div>
+              <div class="info-text">
+                <p class="info-label">Studio Address</p>
+                <a href="https://maps.google.com/?q=301+Cheshire+Drive+Knoxville+TN+37919" target="_blank" rel="noopener" class="info-link">301 Cheshire Drive<br>Knoxville, TN 37919</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Jotform Embed -->
+          <div class="contact-form-wrapper glass-card" style="margin-top: 40px; padding: 30px; border: 1px solid rgba(255, 255, 255, 0.05); position: relative; z-index: 2; min-height: 600px; overflow: hidden; border-radius: 16px;">
+            <div class="card-bg-glow"></div>
+            
+            <!-- Jotform Fallback (Visible if iframe is blocked/fails) -->
+            <div class="jotform-fallback" style="position: absolute; top: 0; left: 0; right: 0; bottom: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; padding: 40px; z-index: 1;">
+              <span style="display: flex; align-items: center; justify-content: center; margin-bottom: 20px; color: var(--bb-cyan);">
+                <svg viewBox="0 0 24 24" width="44" height="44" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+              </span>
+              <h3 style="font-family: var(--font-heading); font-size: 1.3rem; font-weight: 700; margin-bottom: 12px; color: var(--text-primary);">Submit an Inquiry</h3>
+              <p style="color: var(--text-secondary); font-size: 0.9rem; max-width: 320px; margin: 0 auto 24px; line-height: 1.5;">
+                If the interactive booking form doesn't load due to ad-blockers, you can email us directly.
+              </p>
+              <a href="mailto:blue@bluebeatproductions.com?subject=Project%20Inquiry" class="btn btn-primary" style="padding: 12px 24px; font-size: 0.9rem; letter-spacing: 1px; text-decoration: none;">
+                Email Alexander Blue
+              </a>
+            </div>
+
+            <!-- Jotform Iframe (Sits on top of fallback when loaded) -->
+            <iframe
+              id="JotFormIFrame-261781727854065"
+              title="CONTACT US TODAY"
+              credentialless
+              src="https://form.jotform.com/261781727854065"
+              frameborder="0"
+              style="min-width:100%;max-width:100%;height:600px;border:none;background:#0a0c10;position:relative;z-index:2;border-radius:12px;"
+              scrolling="yes"
+            >
+            </iframe>
+          </div>
+        </div>
+
+        <div class="booking-layout reveal-on-scroll">
+          <div class="calendly-embed-wrapper glass-card" style="padding: 10px; overflow: hidden; border: 1px solid rgba(6, 182, 212, 0.25); position: relative; min-height: 700px;">
+            <div class="card-bg-glow" style="background: radial-gradient(circle at top right, rgba(6, 182, 212, 0.15), transparent 70%);"></div>
+            
+            <!-- Fallback state if calendar does not load or is blocked -->
+            <div class="calendly-fallback" style="position: absolute; top: 0; left: 0; right: 0; bottom: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 40px; text-align: center; z-index: 1;">
+              <span style="display: flex; align-items: center; justify-content: center; margin-bottom: 20px; color: var(--bb-cyan);">
+                <svg viewBox="0 0 24 24" width="44" height="44" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect><line x1="16" y1="2" x2="16" y2="6"></line><line x1="8" y1="2" x2="8" y2="6"></line><line x1="3" y1="10" x2="21" y2="10"></line></svg>
+              </span>
+              <h3 style="font-family: var(--font-heading); font-size: 1.3rem; font-weight: 700; margin-bottom: 12px; color: var(--text-primary);">Schedule a Session</h3>
+              <p style="color: var(--text-secondary); font-size: 0.9rem; max-width: 320px; margin: 0 auto 24px; line-height: 1.5;">
+                If the interactive booking calendar doesn't load due to ad-blockers, you can book a free consult directly on Calendly.
+              </p>
+              <a href="https://calendly.com/alexanderblue/30min" target="_blank" rel="noopener" class="btn btn-primary" style="padding: 12px 24px; font-size: 0.9rem; letter-spacing: 1px; text-decoration: none;">
+                Open Calendar in New Tab
+              </a>
+            </div>
+
+            <!-- Calendly inline widget begin -->
+            <iframe
+              id="calendly-iframe"
+              title="Calendly Booking"
+              credentialless
+              src="https://calendly.com/alexanderblue/30min?embed_domain=localhost&embed_type=Inline&hide_event_type_details=1&hide_gdpr_banner=1&background_color=0a0c10&text_color=f3f4f6&primary_color=06b6d4"
+              frameborder="0"
+              style="width:100%; height:700px; border:none; background:#0a0c10; position:relative; z-index:2; border-radius:12px;"
+              scrolling="no"
+            >
+            </iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Lead Magnet / Newsletter Section -->
+  <section id="newsletter" class="newsletter-section" style="padding: 80px 0; background: var(--bg-surface);">
+    <div class="container newsletter-container reveal-on-scroll">
+      <div class="newsletter-content glass-card" style="text-align: center; padding: 40px; border-radius: 16px; border: 1px solid rgba(217, 70, 239, 0.4); position: relative; overflow: hidden;">
+        <div class="card-bg-glow" style="background: radial-gradient(circle at center, rgba(217, 70, 239, 0.15), transparent 70%);"></div>
+        <h2 style="font-family: var(--font-heading); font-size: 2rem; margin-bottom: 15px; position: relative; z-index: 2;">Free Home Studio Recording Checklist</h2>
+        <p style="color: var(--text-secondary); max-width: 600px; margin: 0 auto 24px; position: relative; z-index: 2; line-height: 1.6;">Join the Blue Beat Productions newsletter and get an exclusive, step-by-step checklist to instantly improve your home studio vocal recordings. Plus, receive production tips and studio updates.</p>
+        <form class="newsletter-form" id="newsletter-form" style="display: flex; gap: 10px; max-width: 500px; margin: 0 auto; position: relative; z-index: 2;">
+          <input type="email" id="newsletter-email" placeholder="Enter your email address" required style="flex: 1; padding: 14px 20px; border-radius: 8px; border: 1px solid rgba(255,255,255,0.1); background: rgba(0,0,0,0.5); color: #fff; font-family: var(--font-body); font-size: 1rem; outline: none; transition: border-color 0.3s ease;">
+          <button type="submit" class="btn btn-cta">Get Checklist</button>
+        </form>
+        <p id="newsletter-success" class="hidden" style="color: var(--accent-cyan); margin-top: 15px; position: relative; z-index: 2; font-weight: 600;">Thanks! Your checklist is on the way.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container footer-container">
+      <div class="footer-brand">
+        <a href="/" class="logo" style="text-decoration: none; display: flex; align-items: center;">
+          <img src="/assets/blue-beat-logo-3.png" alt="Blue Beat Productions Logo" style="height: 64px; width: auto; object-fit: contain;">
+        </a>
+        <p class="footer-desc">
+          State-of-the-art music and media production in Knoxville, Tennessee. Merging organic classical depth with futuristic digital mixing, mastering, and video.
+        </p>
+      </div>
+
+      <div class="footer-links">
+        <h4>Navigation</h4>
+        <ul>
+          <li><a href="/">Home</a></li>
+          <li><a href="/music.html">Music Catalog</a></li>
+          <li><a href="/visuals.html">Visuals &amp; Drone</a></li>
+          <li><a href="/services.html">Services &amp; Pricing</a></li>
+          <li><a href="/tools.html">Studio Rates Estimator</a></li>
+          <li><a href="/about.html">About Alexander Blue</a></li>
+          <li><a href="#contact">Book Studio</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-info">
+        <h4>Connect</h4>
+        <p><strong>Studio:</strong> (865) 999-2449</p>
+        <p><strong>Email:</strong> blue@bluebeatproductions.com</p>
+        <p><strong>HQ:</strong> 301 Cheshire Dr, Knoxville, TN 37919</p>
+        <div class="footer-social">
+          <a href="https://instagram.com/bluebeatproductions" target="_blank" rel="noopener" class="social-icon-link" aria-label="Instagram">
+            <svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="2" fill="none"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+          </a>
+          <a href="https://youtube.com/@bluebeatproductions" target="_blank" rel="noopener" class="social-icon-link" aria-label="YouTube">
+            <svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="2" fill="none"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19.13C5.12 19.55 12 19.55 12 19.55s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.42z"></path><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon></svg>
+          </a>
+          <a href="https://simmerdowncentral.com" target="_blank" rel="noopener" class="social-icon-link" aria-label="Simmer Down Central">
+            <svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="2" fill="none"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"></path><path d="M13.73 21a2 2 0 0 1-3.46 0"></path></svg>
+          </a>
+          <a href="https://flyscruffycity.com" target="_blank" rel="noopener" class="social-icon-link" aria-label="Scruffy City Skies">
+            <svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+    
+    <div class="footer-bottom">
+      <div class="container footer-bottom-container">
+        <p>&copy; 2026 Blue Beat Productions. All rights reserved. Supporting independent art & community.</p>
+        <div class="footer-meta-links">
+          <a href="/privacy.html" class="meta-link">Privacy Policy</a>
+          <a href="/terms.html" class="meta-link">Terms of Service</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Submission Success Modal -->
+  <div class="modal-overlay hidden" id="success-modal">
+    <div class="modal-content glass-card">
+      <div class="modal-success-icon">
+        <svg viewBox="0 0 24 24" width="48" height="48" stroke="var(--accent-cyan)" stroke-width="2" fill="none">
+          <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+          <polyline points="22 4 12 14.01 9 11.01"></polyline>
+        </svg>
+      </div>
+      <h3>Intake Form Received!</h3>
+      <p>
+        Thank you for reaching out to Blue Beat Productions. Alexander Blue will review your creative goals and estimate details, and contact you within 24-48 business hours.
+      </p>
+      <button class="btn btn-primary" id="close-modal-btn">Return to Site</button>
+    </div>
+  </div>
+
+  <!-- Lightbox Modal for Portfolio Gallery -->
+  <div class="lightbox-overlay hidden" id="portfolio-lightbox" aria-hidden="true" role="dialog">
+    <button class="lightbox-close" id="lightbox-close" aria-label="Close Lightbox">&times;</button>
+    <button class="lightbox-arrow prev" id="lightbox-prev" aria-label="Previous Image">&#10094;</button>
+    <div class="lightbox-content">
+      <img id="lightbox-img" src="" alt="">
+      <video id="lightbox-video" src="" controls class="hidden"></video>
+      <div class="lightbox-meta">
+        <span class="lightbox-tag" id="lightbox-tag">Photography</span>
+        <h3 id="lightbox-title">Image Title</h3>
+        <p id="lightbox-desc">Detailed photographic metadata and description.</p>
+      </div>
+    </div>
+    <button class="lightbox-arrow next" id="lightbox-next" aria-label="Next Image">&#10095;</button>
+  </div>
+
+  <!-- Floating Consultation CTA Widget -->
+  <div class="floating-cta-widget" id="floating-cta">
+    <div class="floating-cta-pulse"></div>
+    <a href="https://calendly.com/alexanderblue/30min" target="_blank" rel="noopener" class="floating-cta-btn">
+      <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" style="margin-right: 4px; display: inline-block; vertical-align: middle;"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect><line x1="16" y1="2" x2="16" y2="6"></line><line x1="8" y1="2" x2="8" y2="6"></line><line x1="3" y1="10" x2="21" y2="10"></line></svg>
+      <span>Book Free Consult</span>
+    </a>
+    <button class="floating-cta-close" id="floating-cta-close" aria-label="Close widget">&times;</button>
+  </div>
+
+  <!-- Dedicated Blue Beat Navigation & Player Controller -->
+  <script src="/bluebeat-nav.js"></script>
+  <script src="/bluebeat-player.js"></script>
+  <!-- Main JavaScript File -->
+</body>
+</html>

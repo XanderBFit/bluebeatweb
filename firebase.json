@@ -1,16 +1,180 @@
 {
+  "functions": [
+    {
+      "source": "functions",
+      "codebase": "bluebeat-web",
+      "ignore": [
+        "node_modules",
+        ".git",
+        "firebase-debug.log",
+        "firebase-debug.*.log",
+        "*.local"
+      ]
+    }
+  ],
   "hosting": {
-    "site": "blue-beat-web-888",
+    "target": "bluebeat",
     "public": "out",
+    "cleanUrls": false,
+    "trailingSlash": false,
     "ignore": [
       "firebase.json",
       "**/.*",
       "**/node_modules/**"
     ],
+    "redirects": [
+      {
+        "source": "/index.html",
+        "destination": "/",
+        "type": 301
+      },
+      {
+        "source": "/about.html",
+        "destination": "/about",
+        "type": 301
+      },
+      {
+        "source": "/contact.html",
+        "destination": "/contact",
+        "type": 301
+      },
+      {
+        "source": "/privacy.html",
+        "destination": "/privacy",
+        "type": 301
+      },
+      {
+        "source": "/photography.html",
+        "destination": "/photography",
+        "type": 301
+      },
+      {
+        "source": "/visuals.html",
+        "destination": "/photography",
+        "type": 301
+      },
+      {
+        "source": "/knoxville-mixing-mastering.html",
+        "destination": "/knoxville-mixing-mastering",
+        "type": 301
+      },
+      {
+        "source": "/knoxville-recording-studio.html",
+        "destination": "/knoxville-recording-studio",
+        "type": 301
+      },
+      {
+        "source": "/concert-artist-photography-knoxville.html",
+        "destination": "/concert-artist-photography-knoxville",
+        "type": 301
+      },
+      {
+        "source": "/music",
+        "destination": "/knoxville-mixing-mastering",
+        "type": 301
+      },
+      {
+        "source": "/music.html",
+        "destination": "/knoxville-mixing-mastering",
+        "type": 301
+      }
+    ],
     "rewrites": [
       {
         "source": "**",
-        "destination": "/index.html"
+        "function": {
+          "functionId": "bluebeatWeb",
+          "region": "us-central1"
+        }
+      }
+    ],
+    "headers": [
+      {
+        "source": "**",
+        "headers": [
+          {
+            "key": "Vary",
+            "value": "Accept"
+          },
+          {
+            "key": "X-Content-Type-Options",
+            "value": "nosniff"
+          },
+          {
+            "key": "Referrer-Policy",
+            "value": "strict-origin-when-cross-origin"
+          },
+          {
+            "key": "X-Frame-Options",
+            "value": "SAMEORIGIN"
+          },
+          {
+            "key": "Permissions-Policy",
+            "value": "camera=(), microphone=(), geolocation=()"
+          }
+        ]
+      },
+      {
+        "source": "{/llms.txt,/llms-full.txt}",
+        "headers": [
+          {
+            "key": "Content-Type",
+            "value": "text/markdown; charset=utf-8"
+          },
+          {
+            "key": "Cache-Control",
+            "value": "public, max-age=3600"
+          }
+        ]
+      },
+      {
+        "source": "/sitemap.xml",
+        "headers": [
+          {
+            "key": "Content-Type",
+            "value": "application/xml; charset=utf-8"
+          },
+          {
+            "key": "Cache-Control",
+            "value": "public, max-age=3600"
+          }
+        ]
+      },
+      {
+        "source": "{/robots.txt,/manifest.webmanifest}",
+        "headers": [
+          {
+            "key": "Cache-Control",
+            "value": "public, max-age=3600"
+          }
+        ]
+      },
+      {
+        "source": "/_next/static/**",
+        "headers": [
+          {
+            "key": "Cache-Control",
+            "value": "public, max-age=31536000, immutable"
+          }
+        ]
+      },
+      {
+        "source": "**/*.@(mp3|woff2|jpg|jpeg|png|webp|svg|ico)",
+        "headers": [
+          {
+            "key": "Cache-Control",
+            "value": "public, max-age=31536000, immutable, no-transform"
+          }
+        ]
+      },
+      {
+        "source": "{/og-image.png,/icon-192.png,/icon-512.png,/apple-touch-icon.png}",
+        "headers": [
+          {
+            "key": "Cache-Control",
+            "value": "public, max-age=86400"
+          }
+        ]
       }
     ]
   }

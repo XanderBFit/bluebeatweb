@@ -43,3 +43,36 @@ next-env.d.ts
 # firebase
 .firebase/
 install_log.txt
+/functions/node_modules/
+/functions/pages/
+
+# --- Antigravity GitHub Sync Safety Guards ---
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.crt
+*.p12
+*.pfx
+*.exe
+*.zip
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+node_modules/
+.next/
+dist-installer/
+dist-electron/
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+.sessions.json
+.firebase/
+.wrangler/
+npm_*.log
+*.log

@@ -1,5 +1,15 @@
 {
   "projects": {
     "default": "blue-beat-web-888"
-  }
+  },
+  "targets": {
+    "blue-beat-web-888": {
+      "hosting": {
+        "bluebeat": [
+          "blue-beat-web-888"
+        ]
+      }
+    }
+  },
+  "etags": {}
 }
